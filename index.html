@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalkulator Waris Islam - Faraid</title>
+<meta name="description" content="Kalkulator Waris Islam berdasarkan Faraid dan KHI">
+<style>
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{margin:0;background:#f0fdfa;color:#134e4a;padding:16px}
+.wrap{max-width:760px;margin:0 auto}
+header{text-align:center;padding:18px 10px 8px}
+header h1{margin:0;font-size:28px;color:#0f766e}
+header p{color:#475569;margin:6px 0 0}
+.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);margin:16px 0}
+label{display:block;margin:14px 0 6px;font-weight:700;font-size:14px}
+input,select{width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:15px;background:#fff}
+input:focus,select:focus{outline:none;border-color:#0f766e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid>div{margin:0}
+.btn{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;margin-top:16px}
+.btn-primary{background:#0f766e;color:#fff}
+.btn-primary:hover{background:#0d5c56}
+.btn-blue{background:#1d4ed8;color:#fff}
+.btn-outline{background:#fff;color:#0f766e;border:2px solid #0f766e}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:11px 8px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:14px}
+th{background:#f1f5f9}
+.total{font-size:18px;margin-top:14px}
+.badge{display:inline-block;background:#ccfbf1;color:#0f766e;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.warning{background:#fef9c3;border:1px solid #fde68a;padding:12px;border-radius:10px;font-size:13px;line-height:1.5;margin-top:14px}
+.muted{color:#64748b;font-size:13px;line-height:1.5}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #e2e8f0;font-size:14px}
+.row b{color:#0f766e}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr} header h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="badge">FARAID • KHI • GRATIS</div>
+<h1>Kalkulator Waris Islam</h1>
+<p>Hitung pembagian waris yang adil sesuai syariat. Harta yang dihitung adalah harta bersih.</p>
+</header>
+
+<div class="card">
+<h3 style="margin:0">1. Harta Warisan</h3>
+<p class="muted">Isi harta bersih = Total harta - hutang - biaya jenazah - wasiat (maks 1/3).</p>
+<label>Total Harta Bersih (Rp)</label>
+<input type="number" id="harta" placeholder="Contoh: 1000000000" inputmode="numeric">
+<div id="hartaTerbilang" class="muted" style="margin-top:6px"></div>
+
+<div style="margin-top:14px">
+<label style="display:flex;gap:8px;align-items:center;font-weight:600"><input type="checkbox" id="pakaiRincian" style="width:auto"> Hitung dari rincian (harta kotor - hutang - jenazah - wasiat)</label>
+<div id="rincian" style="display:none">
+<div class="grid">
+<div><label>Harta Kotor (Rp)</label><input type="number" id="kotor" placeholder="0"></div>
+<div><label>Hutang (Rp)</label><input type="number" id="hutang" placeholder="0"></div>
+<div><label>Biaya Jenazah (Rp)</label><input type="number" id="jenazah" placeholder="0"></div>
+<div><label>Wasiat (Rp)</label><input type="number" id="wasiat" placeholder="0"></div>
+</div>
+<p class="muted" id="infoWasiat"></p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h3 style="margin:0">2. Ahli Waris yang Masih Hidup</h3>
+<div class="grid">
+<div><label>Suami</label><select id="suami"><option value="0">Tidak ada / Sudah wafat</option><option value="1">Ada - Masih hidup</option></select></div>
+<div><label>Istri (jumlah)</label><select id="istri"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
+<div><label>Ayah</label><select id="ayah"><option value="0">Tidak ada</option><option value="1">Ada</option></select></div>
+<div><label>Ibu</label><select id="ibu"><option value="0">Tidak ada</option><option value="1">Ada</option></select></div>
+<div><label>Anak Laki-laki</label><input type="number" id="anakL" value="0" min="0" max="30"></div>
+<div><label>Anak Perempuan</label><input type="number" id="anakP" value="0" min="0" max="30"></div>
+</div>
+<button class="btn btn-primary" id="btnHitung">Hitung Pembagian Waris →</button>
+<button class="btn btn-outline" id="btnReset">Reset</button>
+</div>
+
+<div class="card" id="output" style="display:none">
+<h3 style="margin:0">3. Hasil Pembagian</h3>
+<div id="tabel"></div>
+<div id="ringkasan"></div>
+<div class="warning"><b>Penting:</b> Kalkulator ini untuk ahli waris utama (suami/istri, ayah, ibu, anak). Kasus dengan kakek, nenek, saudara, cucu, atau ahli waris terhalang (hijab) butuh perhitungan lanjutan. Untuk harta besar / sengketa, minta penetapan ke Pengadilan Agama / ustadz. Ini alat bantu edukasi, bukan fatwa.</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<button class="btn btn-blue" id="btnSalin">Salin Hasil</button>
+<button class="btn btn-primary" id="btnBagikan">Bagikan Link</button>
+</div>
+<button class="btn btn-outline" id="btnPrint" onclick="window.print()">Cetak / Simpan PDF</button>
+</div>
+
+<div class="card">
+<h3 style="margin:0">Cara Pakai</h3>
+<p class="muted">1. Masukkan harta bersih.<br>2. Pilih siapa saja yang masih hidup.<br>3. Klik Hitung. Hasil bisa disalin & dibagikan.<br><br><b>Aturan dasar:</b> Suami 1/2 (tanpa anak) / 1/4 (ada anak). Istri 1/4 (tanpa anak) / 1/8 (ada anak). Ibu 1/3 (tanpa anak) / 1/6 (ada anak). Ayah 1/6 (ada anak) / ashabah (tanpa anak). Anak laki : perempuan = 2 : 1 dari sisa.</p>
+</div>
+<p class="footer">Dibuat untuk dibagikan • Bisa dipakai offline • Tanpa server • GitHub Pages Ready</p>
+</div>
+
+<script>
+// SEMUA PATH RELATIF - TIDAK ADA /style.css ATAU CDN, JADI AMAN DI GITHUB PAGES
+function formatRp(n){return 'Rp '+Math.round(n).toLocaleString('id-ID')}
+function terbilang(n){
+  if(!n) return '';
+  if(n>=1e9) return '≈ '+(n/1e9).toFixed(2).replace(/\.00$/,'')+' Miliar Rupiah';
+  if(n>=1e6) return '≈ '+(n/1e6).toFixed(1)+' Juta Rupiah';
+  if(n>=1e3) return '≈ '+(n/1e3).toFixed(0)+' Ribu Rupiah';
+  return '';
+}
+document.getElementById('pakaiRincian').addEventListener('change',e=>{
+  document.getElementById('rincian').style.display=e.target.checked?'block':'none';
+});
+['kotor','hutang','jenazah','wasiat'].forEach(id=>{
+  document.getElementById(id).addEventListener('input',()=>{
+    let k=+document.getElementById('kotor').value||0;
+    let h=+document.getElementById('hutang').value||0;
+    let j=+document.getElementById('jenazah').value||0;
+    let w=+document.getElementById('wasiat').value||0;
+    let bersih=k-h-j-w;
+    let maksWasiat=(k-h-j)/3;
+    document.getElementById('infoWasiat').textContent = k>0 ? `Maks wasiat 1/3 = ${formatRp(Math.max(0,maksWasiat))} | Harta bersih otomatis = ${formatRp(Math.max(0,bersih))}` : '';
+    if(bersih>0 && w<=maksWasiat+1){ document.getElementById('harta').value=bersih; document.getElementById('hartaTerbilang').textContent=terbilang(bersih); }
+  });
+});
+document.getElementById('harta').addEventListener('input',e=>{
+  document.getElementById('hartaTerbilang').textContent=terbilang(+e.target.value||0);
+});
+
+function hitung(){
+  let T=parseFloat(document.getElementById('harta').value);
+  if(!T||T<=0){alert('Masukkan total harta bersih yang valid');return;}
+  let suami=+document.getElementById('suami').value;
+  let istri=+document.getElementById('istri').value;
+  let ayah=+document.getElementById('ayah').value;
+  let ibu=+document.getElementById('ibu').value;
+  let aL=parseInt(document.getElementById('anakL').value)||0;
+  let aP=parseInt(document.getElementById('anakP').value)||0;
+  if(suami&&istri){alert('Tidak bisa ada suami dan istri sekaligus. Pewaris hanya satu jenis kelamin.');return;}
+  if(!suami&&!istri&&!ayah&&!ibu&&aL===0&&aP===0){alert('Pilih minimal 1 ahli waris');return;}
+  let adaAnak=(aL+aP)>0;
+  let hasil=[]; let sisa=T;
+  function ambil(nama,bagian,ket){
+    if(bagian>sisa) bagian=sisa;
+    sisa-=bagian;
+    if(bagian>0.5) hasil.push({nama,ket:ket||'',persen:bagian/T*100,jumlah:bagian});
+  }
+  if(suami) ambil('Suami', T*(adaAnak?1/4:1/2), adaAnak?'1/4 karena ada anak':'1/2 karena tanpa anak');
+  if(istri>0) ambil(istri+' orang Istri', T*(adaAnak?1/8:1/4), (adaAnak?'1/8':'1/4')+' dibagi rata '+istri+' orang');
+  if(ibu) ambil('Ibu', T*(adaAnak?1/6:1/3), adaAnak?'1/6 karena ada anak':'1/3 karena tanpa anak');
+  if(ayah&&adaAnak) ambil('Ayah', T*1/6, '1/6 karena ada anak');
+  if(adaAnak){
+    let totalBagian=aL*2+aP*1; let sisaAnak=sisa;
+    if(aL>0) ambil(`Anak Laki-laki (${aL} orang)`, sisaAnak*(aL*2/totalBagian), `Ashabah • @ ${formatRp(sisaAnak*2/totalBagian)} / orang • 2 bagian`);
+    if(aP>0) ambil(`Anak Perempuan (${aP} orang)`, sisaAnak*(aP*1/totalBagian), `Ashabah • @ ${formatRp(sisaAnak*1/totalBagian)} / orang • 1 bagian`);
+    sisa=0;
+  } else if(ayah){
+    ambil('Ayah (Ashabah)', sisa, 'Sisa harta');
+  }
+  let html=`<table><tr><th>Ahli Waris</th><th>Bagian</th><th>Jumlah</th></tr>`;
+  hasil.forEach(h=>{ html+=`<tr><td><b>${h.nama}</b><br><span style="color:#64748b;font-size:12px">${h.ket}</span></td><td>${h.persen.toFixed(2)}%</td><td><b style="color:#0f766e">${formatRp(h.jumlah)}</b></td></tr>`; });
+  html+=`</table><div class="total">Total Harta Bersih: <b>${formatRp(T)}</b></div>`;
+  if(sisa>1) html+=`<p style="color:#dc2626;font-size:13px">Sisa tidak terbagi (Radd): ${formatRp(sisa)} - butuh penetapan ulama.</p>`;
+  document.getElementById('tabel').innerHTML=html;
+  let txt=`KALKULATOR WARIS ISLAM\nTotal Harta Bersih: ${formatRp(T)}\n\n`;
+  hasil.forEach(h=>{ txt+=`${h.nama} (${h.persen.toFixed(2)}%): ${formatRp(h.jumlah)}\n`; });
+  txt+=`\nHitung di: ${window.location.href}`;
+  document.getElementById('ringkasan').dataset.teks=txt;
+  document.getElementById('output').style.display='block';
+  document.getElementById('output').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('btnHitung').addEventListener('click',hitung);
+document.getElementById('btnReset').addEventListener('click',()=>{location.reload()});
+document.getElementById('btnSalin').addEventListener('click',()=>{
+  let t=document.getElementById('ringkasan').dataset.teks||'Belum ada hasil';
+  navigator.clipboard.writeText(t).then(()=>alert('Hasil tersalin!'));
+});
+document.getElementById('btnBagikan').addEventListener('click',()=>{
+  let url=window.location.href;
+  if(navigator.share){navigator.share({title:'Kalkulator Waris Islam',url}).catch(()=>{});} else {navigator.clipboard.writeText(url).then(()=>alert('Link tersalin: '+url));}
+});
+</script>
+</body>
+</html>
