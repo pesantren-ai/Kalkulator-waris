@@ -3,182 +3,359 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kalkulator Waris Islam - Faraid</title>
-<meta name="description" content="Kalkulator Waris Islam berdasarkan Faraid dan KHI">
+<title>Kalkulator Waris — Kitab Al-Umm, Juz 4, Halaman 75–92</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-body{margin:0;background:#f0fdfa;color:#134e4a;padding:16px}
-.wrap{max-width:760px;margin:0 auto}
-header{text-align:center;padding:18px 10px 8px}
-header h1{margin:0;font-size:28px;color:#0f766e}
-header p{color:#475569;margin:6px 0 0}
-.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 20px rgba(0,0,0,.06);margin:16px 0}
-label{display:block;margin:14px 0 6px;font-weight:700;font-size:14px}
-input,select{width:100%;padding:12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:15px;background:#fff}
-input:focus,select:focus{outline:none;border-color:#0f766e}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.grid>div{margin:0}
-.btn{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer;margin-top:16px}
-.btn-primary{background:#0f766e;color:#fff}
-.btn-primary:hover{background:#0d5c56}
-.btn-blue{background:#1d4ed8;color:#fff}
-.btn-outline{background:#fff;color:#0f766e;border:2px solid #0f766e}
-table{width:100%;border-collapse:collapse;margin-top:12px}
-th,td{padding:11px 8px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:14px}
-th{background:#f1f5f9}
-.total{font-size:18px;margin-top:14px}
-.badge{display:inline-block;background:#ccfbf1;color:#0f766e;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
-.warning{background:#fef9c3;border:1px solid #fde68a;padding:12px;border-radius:10px;font-size:13px;line-height:1.5;margin-top:14px}
-.muted{color:#64748b;font-size:13px;line-height:1.5}
-.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #e2e8f0;font-size:14px}
-.row b{color:#0f766e}
-.footer{text-align:center;color:#94a3b8;font-size:12px;padding:10px}
-@media(max-width:520px){.grid{grid-template-columns:1fr} header h1{font-size:24px}}
+:root{--gold:#FFD700;--gold2:#FFB300;--bg:#060913;--card:#101426;--card2:#171D3A;--text:#FFFFFF;--muted:#A9B1D6;--green:#00E676;--blue:#2979FF;--red:#FF1744;--orange:#FF9100}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.9}
+header{text-align:center;padding:48px 16px 36px;border-bottom:2px solid rgba(255,215,0,0.25);background:rgba(6,9,19,0.9)}
+.logo{width:100px;height:100px;border-radius:50%;border:3px solid var(--gold);object-fit:cover;margin-bottom:16px}
+.judul{color:var(--gold);font-size:2.5rem;font-weight:800;letter-spacing:1px;line-height:1.2}
+.sub{color:var(--text);font-size:1.15rem;font-weight:700;margin-top:14px}
+.arab{font-family:'Amiri',serif;color:var(--gold);font-size:1.9rem;margin:20px 0 10px;line-height:1.6}
+.info{color:var(--muted);font-size:0.98rem;line-height:1.8;margin-top:12px}.info b{color:#fff}
+.badge-gratis{margin-top:18px;display:inline-block;padding:10px 22px;border-radius:999px;border:1px solid rgba(255,215,0,0.35);color:var(--gold);font-weight:800;letter-spacing:0.5px}
+.wrap{max-width:1380px;margin:28px auto 0;padding:0 20px}
+.box{background:linear-gradient(180deg,#1A2145,#12182F);border:1px solid rgba(255,215,0,.3);border-radius:22px;padding:30px}
+.box h2{color:var(--gold);font-size:1.4rem}
+.txt{color:#E8EAFF;font-size:.98rem;line-height:2.05;text-align:justify}
+.terj{font-size:.92rem;line-height:1.95;color:#C7CFE8;margin-top:12px;text-align:justify}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:20px}
+.mcard{background:rgba(0,0,0,.3);border-radius:14px;padding:16px;border-left:4px solid var(--gold)}.mcard strong{display:block;color:#fff;margin-bottom:4px}.mcard span{color:#C7CFE8;font-size:.86rem;line-height:1.7}
+.src{margin-top:16px;font-size:.78rem;color:var(--muted);font-style:italic}
+.container{max-width:1380px;margin:28px auto;padding:0 20px 40px;display:grid;grid-template-columns:400px 1fr;gap:26px}
+.card{background:linear-gradient(180deg,var(--card),var(--card2));border-radius:22px;border:1px solid rgba(255,255,255,0.08);padding:26px}
+.card h3{color:var(--gold);font-size:1.2rem;border-left:5px solid var(--gold);padding-left:14px;margin-bottom:18px;letter-spacing:0.5px}
+label{display:block;margin:16px 0 6px;font-weight:700;color:var(--muted);font-size:0.8rem;text-transform:uppercase;letter-spacing:0.6px}
+input,select{width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.12);background:#080A14;color:#fff;font-weight:600;font-size:0.98rem;outline:none}
+input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(255,215,0,0.15)}
+button{width:100%;padding:16px;margin-top:22px;border:none;border-radius:14px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#000;font-weight:900;font-size:1.05rem;cursor:pointer;letter-spacing:0.6px}
+button:hover{transform:translateY(-2px)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result-item{background:rgba(255,255,255,0.05);border-radius:16px;padding:18px;margin:16px 0;border-left:6px solid var(--gold);border-right:1px solid rgba(255,255,255,0.06);border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06)}
+.result-item.warn{border-left-color:var(--orange);background:rgba(255,145,0,0.08)}
+.result-item.danger{border-left-color:var(--red);background:rgba(255,23,68,0.08)}
+.result-item.ok{border-left-color:var(--green);background:rgba(0,230,118,0.08)}
+.rp{font-weight:800;color:var(--gold);font-size:1.15rem}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:0.72rem;font-weight:800;margin-top:10px;letter-spacing:0.6px}
+.furudh{background:var(--green);color:#000}.ashabah{background:var(--blue);color:#fff}.mahjub{background:var(--red);color:#fff}.baitul{background:var(--orange);color:#000}
+.dalil-box{margin-top:14px;padding:16px;border-radius:12px;background:rgba(0,0,0,0.35);border:1px dashed rgba(255,215,0,0.35)}
+.dalil-arab{font-family:'Amiri',serif;color:var(--gold);font-size:1.25rem;display:block;text-align:right;line-height:1.8;margin-bottom:8px;white-space:pre-wrap}
+.dalil-title{color:var(--gold);font-weight:800;font-size:0.92rem;margin-bottom:4px}
+.dalil-text{color:#E8EAFF;font-size:0.9rem;white-space:pre-wrap}
+.dalil-arti{color:#C7CFE8;font-size:0.88rem;margin-top:8px;border-left:3px solid var(--blue);padding-left:10px}
+.dalil-sumber{margin-top:8px;font-size:0.75rem;color:var(--muted);font-style:italic}
+.hasil-tabel{width:100%;border-collapse:collapse;margin:12px 0;background:rgba(0,0,0,.3);border-radius:12px;overflow:hidden}
+.hasil-tabel th{background:rgba(255,215,0,.18);color:var(--gold);padding:10px;text-align:left;font-size:.82rem}
+.hasil-tabel td{padding:10px;border-top:1px solid rgba(255,255,255,.1);font-size:.88rem;vertical-align:top}
+.hasil-tabel .frac{font-weight:900;color:#fff;font-size:1.02rem}.hasil-tabel .pers{color:#FFE082;font-weight:700}.hasil-tabel .nom{color:var(--gold);font-weight:800}
+hr{border:none;border-top:1px solid rgba(255,255,255,0.08);margin:20px 0}
+.pesantren{background:linear-gradient(180deg,#1A2145,#12182F);border-top:4px solid var(--gold);border-bottom:4px solid var(--gold);text-align:center;padding:52px 20px}
+.plabel{display:inline-block;padding:10px 26px;border-radius:999px;background:#FFD700;color:#000;font-weight:900;letter-spacing:2px}
+.pjudul{margin-top:18px;font-size:3.3rem;font-weight:900;line-height:1.05;color:#FFD700}.pjudul span{display:block;color:#fff}
+.parab{font-family:'Amiri',serif;color:#FFD700;font-size:2rem;margin:16px 0;line-height:1.7}
+.pdesc{font-size:1.32rem;font-weight:800;line-height:1.6}
+footer{background:#080A14;text-align:center;padding:38px 16px}.dana{font-size:1.55rem;font-weight:800;color:var(--gold)}
+.wa{display:inline-block;margin-top:14px;background:#25D366;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:800}
+@media(max-width:1020px){.container{grid-template-columns:1fr}.judul{font-size:1.9rem}.arab{font-size:1.4rem}.grid3{grid-template-columns:1fr}.pjudul{font-size:2.45rem}}
 </style>
 </head>
 <body>
-<div class="wrap">
 <header>
-<div class="badge">FARAID • KHI • GRATIS</div>
-<h1>Kalkulator Waris Islam</h1>
-<p>Hitung pembagian waris yang adil sesuai syariat. Harta yang dihitung adalah harta bersih.</p>
+<img src="logo.png" class="logo" onerror="this.style.display='none'" alt="logo">
+<div class="judul">KALKULATOR WARIS IMAM AS-SYAFI‘I</div>
+<div class="sub">Berdasarkan Dalil Al-Qur’an dan Hadis<br>yang Dihimpun dalam Kitab Al-Umm</div>
+<div class="arab">علم الفرائض على مذهب الإمام الشافعي من كتاب الأم</div>
+<div class="info">Pesantren Digital Indonesia<br>Disusun oleh: <b>Kang Badar</b><br>(Murid KH. Muhammad Niam Sutaman, Lc., LL.M.)<br>Kitab Al-Umm, Juz 4, Halaman 75–92</div>
+<div class="badge-gratis">Disebarluaskan secara gratis sebagai bentuk dakwah dan penyebaran ilmu.</div>
 </header>
 
+<div class="wrap"><div class="box">
+<h2>Muqaddimah Penyusun</h2>
+<div class="txt" style="margin-top:14px">
+<p>Segala puji bagi Allah, Rabb semesta alam. Shalawat dan salam semoga tercurah kepada Nabi Muhammad shallallahu 'alaihi wasallam, kepada keluarga beliau, para sahabat beliau, dan kepada orang-orang yang mengikuti petunjuk beliau hingga hari kiamat.</p>
+<p style="margin-top:16px">Karya ini disusun atas permintaan seorang sahabat yang menghendaki adanya sebuah alat hitung waris yang sederhana, yang dapat dipergunakan langsung oleh umat, dengan tetap berpegang kepada dalil Al-Qur'an dan Hadis yang dihimpun dalam Kitab Al-Umm, Madzhab Imam As-Syafi'i, Juz 4, Halaman 75–92.</p>
+<p style="margin-top:16px">Penyusun menyusun karya ini dalam kapasitas sebagai penuntut ilmu, bukan dalam kapasitas sebagai mufti. Metode penulisan dalam karya ini adalah sebagai berikut: setiap ahli waris disebutkan bagiannya secara tersendiri, disertai nominal, pecahan, dan persentasenya, kemudian disertai dalil yang berkaitan dengan ahli waris tersebut. Dalil yang tidak berkaitan dengan ahli waris yang sedang dibahas tidak disebutkan.</p>
+<p style="margin-top:16px">Setiap bagian ditampilkan dalam tiga bentuk: <b>pecahan</b> seperti 1/2, 1/4, 1/6, 1/3, 1/8, 2/3; <b>persentase</b> seperti 50%, 25%, 16,67%, 33,33%, 12,5%, 66,67%; dan <b>nominal</b> dalam Rupiah. Contoh: Suami 1/2 = 50% = Rp 60.000.000.</p>
+<p style="margin-top:16px">Karya ini disebarluaskan secara gratis, tanpa maksud komersial, sebagai bentuk dakwah dan penyebaran ilmu. Barangsiapa mendapati kekeliruan di dalamnya, penyusun mengharapkan dengan penuh hormat agar sudi memberikan koreksi melalui nomor WhatsApp 0815-7396-0016.</p>
+<p style="margin-top:20px">Kp. Sukatani, Wangunsari, Cisolok, Sukabumi, Jawa Barat<br><span style="color:#FFD700;font-weight:800">Penyusun, Kang Badar</span><br><span style="color:#C7CFE8;font-size:.88rem">Murid KH. Muhammad Niam Sutaman, Lc., LL.M.</span></p>
+</div></div></div>
+
+<div class="wrap"><div class="box" style="margin-top:28px">
+<h2>Muqaddimah Imam As-Syafi'i</h2>
+<div class="terj">
+<b>As-Syafi'i (150–204 H, 767–820 M).</b> Nama beliau adalah <b>Muhammad bin Idris bin Al-'Abbas bin 'Utsman bin Syafi' Al-Qurasyi bin 'Abdil Muththalib bin 'Abdi Manaf</b>. Beliau dinisbatkan kepada Syafi', sehingga dikatakan As-Syafi'i, sebagaimana beliau dinisbatkan kepada 'Abdil Muththalib, sehingga dikatakan Al-Muththalibi, dan sebagaimana beliau dinisbatkan kepada Makkah, karena Makkah adalah negeri bapak-bapak dan kakek-kakeknya, sehingga dikatakan Al-Makki. Hanya saja, nisbah yang pertama itulah yang lebih dominan pada beliau.<br><br>
+Beliau dilahirkan di kota <b>Ghazza, Palestina</b>, ketika ayahnya, Idris, keluar dari Makkah menuju ke sana untuk suatu keperluan, lalu beliau wafat di sana, sedangkan ibunya sedang mengandung beliau. Ibunya melahirkan beliau di sana, kemudian kembali membawa beliau ke Makkah setelah dua tahun. Beliau menghafal Al-Qur'an di Makkah pada usia tujuh tahun, dan menghafal Muwaththa' Malik pada usia sepuluh tahun. Beliau bergaul dengan kabilah Hudzail, yang termasuk orang Arab yang paling fasih, lalu beliau mengambil faedah dari mereka, menghafal syair-syair mereka, dan dijadikan permisalan dalam kefasihan.<br><br>
+Beliau mengambil fikih Malik langsung dari Malik. Beliau bertafaqquh di Makkah kepada Syaikh Al-Haram dan Muftinya, Muslim bin Khalid Az-Zanji, yang wafat tahun 180 H, dan Sufyan bin 'Uyainah Al-Hilali, yang wafat tahun 198 H, dan selain keduanya dari para ulama. Kemudian beliau melakukan perjalanan ke Yaman untuk memangku jabatan yang diberikan kepadanya oleh Mush'ab bin 'Abdillah Al-Qurasyi, Qadhi Yaman. Kemudian beliau melakukan perjalanan ke Irak tahun 184 H, menelaah apa yang ada pada ulama Irak, dan memberikan faedah kepada mereka berupa apa yang ada pada ulama Hijaz. Beliau mengenal Muhammad bin Al-Hasan, sahabat Abu Hanifah, mengambil fikih Abu Hanifah darinya, dan berdebat dengannya dalam banyak masalah. Debat-debat tersebut diangkat kepada Khalifah Harun Ar-Rasyid, lalu beliau merasa senang dengannya. Kemudian As-Syafi'i melakukan perjalanan setelah itu ke Mesir, bertemu dengan para ulamanya, memberikan kepada mereka dan mengambil dari mereka. Kemudian beliau kembali lagi ke Baghdad tahun 195 H, pada masa kekhilafahan Al-Amin. Pada masa ini, As-Syafi'i telah menjadi imam yang memiliki madzhab yang mandiri dan manhaj yang khusus. Beliau menetap di Irak selama dua tahun, kemudian kembali ke Hijaz setelah menyusun kitabnya, <b>Al-Hujjah</b>, yang diriwayatkan darinya oleh empat orang muridnya di Irak, yaitu: Ahmad bin Hanbal, Abu Tsaur, Az-Za'farani, dan Al-Karabisi. Kemudian beliau kembali untuk ketiga kalinya ke Irak tahun 198 H, menetap di sana beberapa bulan, kemudian melakukan perjalanan ke Mesir tahun 199 H atau tahun 200 H, menurut pendapat sebagian sejarawan. Beliau singgah sebagai tamu yang mulia pada 'Abdullah bin Al-Hakam, di kota Al-Fusthath. Setelah beliau bergaul dengan orang-orang Mesir dan mengetahui tradisi, 'urf, dan adat mereka yang menyelisihi apa yang ada pada penduduk Irak dan Hijaz, beliau berpikir untuk meninjau kembali apa yang beliau diktekan kepada Al-Buwaithi, Al-Muzani, dan Ar-Rabi' Al-Muradi di Irak. Beliau tetap di Mesir sampai wafat di sana tahun 204 H, dan makam beliau di sana masyhur.<br><br>
+Beliau menyusun dalam madzhabnya yang lama kitab Al-Hujjah. Kitab ini tidak sampai kepada kita dengan bentuknya, karena beliau meninjau kembali dan mengambil sebagian masalah darinya dalam madzhabnya yang baru, dalam Kitab Al-Umm, yang beliau diktekan kepada murid-muridnya di Mesir. Kitab Al-Umm tidak sampai kepada kita kecuali melalui riwayat Ar-Rabi' Al-Muradi. Itulah yang tercetak sekarang dalam tujuh jilid.<br><br>
+As-Syafi'i dipandang sebagai orang pertama yang menyusun ilmu Ushul Fiqih. Hal itu tampak dalam kitabnya yang bernama <b>Ar-Risalah</b>. Beliau menulisnya di Makkah dan mengirimkannya kepada 'Abdurrahman bin Mahdi, penguasa Irak ketika itu, melalui Al-Harits bin Syuraij Al-Khawarizmi Al-Baghdadi, yang dinamakan An-Naqqal, karena beliau yang memindahkan Ar-Risalah ini. Ketika As-Syafi'i melakukan perjalanan ke Mesir, beliau mendiktekan Ar-Risalah sekali lagi kepada Ar-Rabi' bin Sulaiman Al-Muradi. Apa yang beliau diktekan kepada Ar-Rabi' dinamakan Ar-Risalah Al-Jadidah, dan apa yang beliau kirimkan kepada 'Abdurrahman bin Mahdi dinamakan Ar-Risalah Al-Qadimah. Ar-Risalah Al-Qadimah telah hilang. Yang ada di tangan kita adalah Ar-Risalah Al-Jadidah, yang beliau diktekan kepada Ar-Rabi'. Madzhab As-Syafi'i tersebar di Hijaz, Irak, Mesir, Syam, Palestina, 'Adn, dan Hadhramaut. Madzhab ini adalah madzhab yang dominan di <b>Indonesia, Sri Lanka, dan di kalangan Muslim Filipina, Jawa, Indochina, dan Australia.</b>
+</div>
+<div class="dalil-box"><div class="dalil-arab">كتاب الله أولاً وسنة الرسول ثانيًا، ثم الإجماع والقياس والعرف والاستصحاب</div><div class="dalil-title">Dalil — Tertib Ushul Madzhab As-Syafi'i</div><div class="dalil-text">As-Syafi'i menyusun ushul madzhabnya dengan tertib sebagaimana tersebut dalam nash di atas.</div><div class="dalil-arti"><b>Artinya:</b> Kitabullah pertama, Sunnah Rasul kedua, kemudian Ijma', Qiyas, 'Urf, dan Istishhab.</div><div class="dalil-sumber">Sumber: Intisari Biografi Imam As-Syafi'i (150–204 H). Dinukil dari Al-Mawsu'ah Al-'Arabiyyah Al-'Alamiyyah.</div></div>
+<div class="grid3"><div class="mcard"><strong>Nasab dan Kelahiran</strong><span>Muhammad bin Idris bin Al-'Abbas bin 'Utsman bin Syafi' Al-Qurasyi. Lahir di Ghazza, Palestina, tahun 150 H. Wafat di Mesir tahun 204 H.</span></div><div class="mcard"><strong>Perjalanan Ilmu</strong><span>Makkah — Yaman — Irak 184 H — Mesir — Baghdad 195 H — Irak 198 H — Mesir 199 / 200 H. Guru: Malik, Muslim bin Khalid Az-Zanji, Sufyan bin 'Uyainah, Muhammad bin Al-Hasan.</span></div><div class="mcard"><strong>Karya dan Madzhab</strong><span>Al-Hujjah (Qadim), Al-Umm (Jadid, 7 jilid, riwayat Ar-Rabi' Al-Muradi), Ar-Risalah (Qadimah dan Jadidah). Tertib: Kitabullah, Sunnah, Ijma', Qiyas, 'Urf, Istishhab.</span></div></div>
+<div class="src">Sumber: Intisari Biografi Imam As-Syafi'i (150–204 H). Dinukil dari Al-Mawsu'ah Al-'Arabiyyah Al-'Alamiyyah.</div>
+</div></div>
+
+<div class="container">
 <div class="card">
-<h3 style="margin:0">1. Harta Warisan</h3>
-<p class="muted">Isi harta bersih = Total harta - hutang - biaya jenazah - wasiat (maks 1/3).</p>
-<label>Total Harta Bersih (Rp)</label>
-<input type="number" id="harta" placeholder="Contoh: 1000000000" inputmode="numeric">
-<div id="hartaTerbilang" class="muted" style="margin-top:6px"></div>
-
-<div style="margin-top:14px">
-<label style="display:flex;gap:8px;align-items:center;font-weight:600"><input type="checkbox" id="pakaiRincian" style="width:auto"> Hitung dari rincian (harta kotor - hutang - jenazah - wasiat)</label>
-<div id="rincian" style="display:none">
-<div class="grid">
-<div><label>Harta Kotor (Rp)</label><input type="number" id="kotor" placeholder="0"></div>
-<div><label>Hutang (Rp)</label><input type="number" id="hutang" placeholder="0"></div>
-<div><label>Biaya Jenazah (Rp)</label><input type="number" id="jenazah" placeholder="0"></div>
-<div><label>Wasiat (Rp)</label><input type="number" id="wasiat" placeholder="0"></div>
-</div>
-<p class="muted" id="infoWasiat"></p>
-</div>
-</div>
-</div>
-
-<div class="card">
-<h3 style="margin:0">2. Ahli Waris yang Masih Hidup</h3>
-<div class="grid">
-<div><label>Suami</label><select id="suami"><option value="0">Tidak ada / Sudah wafat</option><option value="1">Ada - Masih hidup</option></select></div>
-<div><label>Istri (jumlah)</label><select id="istri"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div>
-<div><label>Ayah</label><select id="ayah"><option value="0">Tidak ada</option><option value="1">Ada</option></select></div>
-<div><label>Ibu</label><select id="ibu"><option value="0">Tidak ada</option><option value="1">Ada</option></select></div>
-<div><label>Anak Laki-laki</label><input type="number" id="anakL" value="0" min="0" max="30"></div>
-<div><label>Anak Perempuan</label><input type="number" id="anakP" value="0" min="0" max="30"></div>
-</div>
-<button class="btn btn-primary" id="btnHitung">Hitung Pembagian Waris →</button>
-<button class="btn btn-outline" id="btnReset">Reset</button>
-</div>
-
-<div class="card" id="output" style="display:none">
-<h3 style="margin:0">3. Hasil Pembagian</h3>
-<div id="tabel"></div>
-<div id="ringkasan"></div>
-<div class="warning"><b>Penting:</b> Kalkulator ini untuk ahli waris utama (suami/istri, ayah, ibu, anak). Kasus dengan kakek, nenek, saudara, cucu, atau ahli waris terhalang (hijab) butuh perhitungan lanjutan. Untuk harta besar / sengketa, minta penetapan ke Pengadilan Agama / ustadz. Ini alat bantu edukasi, bukan fatwa.</div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
-<button class="btn btn-blue" id="btnSalin">Salin Hasil</button>
-<button class="btn btn-primary" id="btnBagikan">Bagikan Link</button>
-</div>
-<button class="btn btn-outline" id="btnPrint" onclick="window.print()">Cetak / Simpan PDF</button>
+<h3>1. Harta dan Ahli Waris</h3>
+<label>Harta Bersih (Setelah Hutang dan Wasiat)</label><input id="harta" type="number" placeholder="Contoh: 120000000">
+<label>Keadaan Pewaris</label><select id="statusPewaris"><option value="meninggal">Sudah Meninggal — Yakin Wafat</option><option value="hidup">Masih Hidup</option><option value="mafqud">Mafqud — Belum Yakin Wafat</option><option value="murtad_hidup">Murtad — Masih Hidup</option></select>
+<label>Bab — Kitab Al-Umm, Juz 4</label><select id="kasus"><option value="umum">Umum — Furudh, Jadd, Radd</option><option value="musyrikah">Musyrikah</option><option value="murtad">Murtad / Beda Agama</option><option value="majus">Majus — Dua Sebab</option><option value="mulaanah">Walad Mula'anah / Zina</option><option value="wala">Wala' / Mu'tiq</option></select>
+<div class="grid2"><div><label>Suami</label><select id="suami"><option value="0">Tidak Ada</option><option value="1">Ada</option></select></div><div><label>Istri</label><select id="istri"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></div></div>
+<div class="grid2"><div><label>Ayah Kandung</label><select id="ayah"><option value="0">Tidak Ada</option><option value="1">Ada</option></select></div><div><label>Ibu Kandung</label><select id="ibu"><option value="0">Tidak Ada</option><option value="1">Ada</option></select></div></div>
+<div class="grid2"><div><label>Kakek (Jadd) — Apabila Ayah Telah Tiada</label><select id="jadd"><option value="0">Tidak Ada</option><option value="1">Ada</option></select></div><div><label>Saudara Kandung / Seayah — Laki-laki</label><input id="saudaraL" type="number" value="0" min="0"></div></div>
+<div class="grid2"><div><label>Saudara Kandung / Seayah — Perempuan</label><input id="saudaraP" type="number" value="0" min="0"></div><div><label>Saudara Seibu (Laki-laki dan Perempuan, dihitung jumlahnya)</label><input id="sSeibu" type="number" value="0" min="0"></div></div>
+<div class="grid2"><div><label>Anak Laki-laki</label><input id="anakL" type="number" value="0" min="0"></div><div><label>Anak Perempuan</label><input id="anakP" type="number" value="0" min="0"></div></div>
+<div class="grid2"><div><label>Saudari Kandung / Seayah — Tambahan (apabila ada, akan digabung dengan kolom di atas)</label><input id="saudari" type="number" value="0" min="0"></div><div><label>Mu'tiq / Yang Memerdekakan</label><select id="mutiq"><option value="0">Tidak Ada</option><option value="1">Ada</option></select></div></div>
+<label>Mawani' (Penghalang Waris) — Sesuai Al-Umm</label><select id="pencegah"><option value="0">Tidak Ada — Semua Muslim, Merdeka, Tidak Membunuh</option><option value="kafir">Ada yang Kafir / Murtad — Beda Agama</option><option value="budak">Ada yang Budak — Hamba Sahaya</option><option value="bunuh">Ada Pembunuh Pewaris — Qatil</option><option value="bunuh_khatha">Ada Pembunuh Khatha' — Terdapat Khilaf</option></select>
+<button onclick="hitung()">Hitung Pembagian</button>
+<div style="margin-top:14px;color:var(--muted);font-size:0.8rem;text-align:center">Apabila tidak ditemukan dalam kitab, tertulis: Belum Ditemukan.</div>
 </div>
 
 <div class="card">
-<h3 style="margin:0">Cara Pakai</h3>
-<p class="muted">1. Masukkan harta bersih.<br>2. Pilih siapa saja yang masih hidup.<br>3. Klik Hitung. Hasil bisa disalin & dibagikan.<br><br><b>Aturan dasar:</b> Suami 1/2 (tanpa anak) / 1/4 (ada anak). Istri 1/4 (tanpa anak) / 1/8 (ada anak). Ibu 1/3 (tanpa anak) / 1/6 (ada anak). Ayah 1/6 (ada anak) / ashabah (tanpa anak). Anak laki : perempuan = 2 : 1 dari sisa.</p>
-</div>
-<p class="footer">Dibuat untuk dibagikan • Bisa dipakai offline • Tanpa server • GitHub Pages Ready</p>
-</div>
+<h3>2. Hasil Pembagian</h3>
+<div style="margin:12px 0;padding:12px;border-radius:10px;background:rgba(0,0,0,0.25);border:1px solid rgba(255,215,0,0.18)">
+<div style="color:var(--gold);font-weight:800;font-size:0.8rem;margin-bottom:6px">Keterangan Istilah</div>
+<div style="font-size:0.78rem;line-height:1.6;color:#C7CFE8">
+<b style="color:#00E676">Furudh</b> = Bagian pasti yang sudah ditentukan Al-Qur'an dan Hadis. Tidak dapat ditambah dan tidak dapat dikurangi.<br>
+<b style="color:#2979FF">Ashabah</b> = Ahli waris yang mengambil sisa harta setelah Furudh dibagi.<br>
+<b style="color:#2979FF">Ashabah Bil Ghair</b> = Perempuan yang menjadi Ashabah karena bersama laki-laki (2:1).<br>
+<b style="color:#B388FF">Ashabah Ma'al Ghair</b> = Saudari kandung / seayah yang menjadi Ashabah karena bersama anak perempuan / cucu perempuan.<br>
+<b style="color:#FF1744">Mahjub</b> = Terhalang. Tidak mendapat waris karena ada ahli waris yang lebih dekat, atau karena Mawani'.<br>
+<b style="color:#FF1744">Mahjub Nuqshan</b> = Turun bagian, bukan hilang seluruhnya (Ibu dari 1/3 turun ke 1/6).<br>
+<b style="color:#FF9100">Baitul Mal</b> = Kas Kaum Muslimin. Sisa setelah Furudh dan Ashabah, karena Radd bathil dalam Madzhab Syafi'i.<br>
+<b style="color:#FF9100">Wala' / Mu'tiq</b> = Majikan yang memerdekakan budak.<br>
+<b style="color:#fff">'Aul</b> = Apabila total Furudh melebihi 100%, semua bagian dikurangi secara proporsional.<br>
+<b style="color:#fff">'Umariyatain</b> = Suami + Ayah + Ibu, atau Istri + Ayah + Ibu, tanpa walad dan tanpa saudara banyak. Ibu mendapat 1/3 sisa setelah suami / istri.<br>
+<b style="color:#fff">Pecahan</b> = 1/2 = 50%, 1/4 = 25%, 1/6 = 16,67%, 1/3 = 33,33%, 1/8 = 12,5%, 2/3 = 66,67%.
+</div></div>
+<div id="hasil"><div class="result-item warn"><div class="rp">Belum Ada Data</div><div class="dalil-text">Isilah harta dan ahli waris, kemudian tekan tombol Hitung Pembagian.</div></div></div>
+</div></div>
+
+<section class="pesantren">
+<div class="plabel">PESANTREN DIGITAL INDONESIA</div>
+<div class="pjudul">PESANTREN<span>DIGITAL INDONESIA</span></div>
+<div class="parab">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ • خَيْرُكُمْ مَنْ تَعَلَّمَ الْعِلْمَ وَعَلَّمَهُ</div>
+<div class="pdesc">Bumi Allah, Kawasan Santri Online, Dunia Maya<br><small style="font-size:1.05rem;color:#FFE082">Global Digital Campus — Ilmu Waris dari Kitab Al-Umm, Juz 4, Halaman 75–92</small></div>
+</section>
+<footer>
+<h3>Donasi dan Koreksi</h3><p>Dukung perjuangan dakwah dan pengembangan Pesantren Digital ini.</p><div class="dana">DANA: 081573960016</div><p>a.n. Badar Rustandi</p><a class="wa" href="https://wa.me/6281573960016" target="_blank">Koreksi via WhatsApp: 081573960016</a><p>Semoga menjadi amal jariyah. Jazakumullahu Khairan.</p><p style="margin-top:18px"><b>Kang Badar</b><br>Kp. Sukatani, Wangunsari — Cisolok, Sukabumi, Jawa Barat<br>Sumber: Kitab Al-Umm, Juz 4, Halaman 75–92</p>
+</footer>
 
 <script>
-// SEMUA PATH RELATIF - TIDAK ADA /style.css ATAU CDN, JADI AMAN DI GITHUB PAGES
-function formatRp(n){return 'Rp '+Math.round(n).toLocaleString('id-ID')}
-function terbilang(n){
-  if(!n) return '';
-  if(n>=1e9) return '≈ '+(n/1e9).toFixed(2).replace(/\.00$/,'')+' Miliar Rupiah';
-  if(n>=1e6) return '≈ '+(n/1e6).toFixed(1)+' Juta Rupiah';
-  if(n>=1e3) return '≈ '+(n/1e3).toFixed(0)+' Ribu Rupiah';
-  return '';
-}
-document.getElementById('pakaiRincian').addEventListener('change',e=>{
-  document.getElementById('rincian').style.display=e.target.checked?'block':'none';
-});
-['kotor','hutang','jenazah','wasiat'].forEach(id=>{
-  document.getElementById(id).addEventListener('input',()=>{
-    let k=+document.getElementById('kotor').value||0;
-    let h=+document.getElementById('hutang').value||0;
-    let j=+document.getElementById('jenazah').value||0;
-    let w=+document.getElementById('wasiat').value||0;
-    let bersih=k-h-j-w;
-    let maksWasiat=(k-h-j)/3;
-    document.getElementById('infoWasiat').textContent = k>0 ? `Maks wasiat 1/3 = ${formatRp(Math.max(0,maksWasiat))} | Harta bersih otomatis = ${formatRp(Math.max(0,bersih))}` : '';
-    if(bersih>0 && w<=maksWasiat+1){ document.getElementById('harta').value=bersih; document.getElementById('hartaTerbilang').textContent=terbilang(bersih); }
-  });
-});
-document.getElementById('harta').addEventListener('input',e=>{
-  document.getElementById('hartaTerbilang').textContent=terbilang(+e.target.value||0);
-});
-
+const DB = {
+mawani:{judul:"Dalil — Mawani' Al-Irts",arab:"لا يرث أحد ممن سمي له ميراث حتى يكون دينه دين الميت الموروث ويكون حرا، ويكون بريئا من أن يكون قاتلا للموروث",dalil:"Tidak waris sampai tiga syarat terpenuhi: seagama dengan mayit, merdeka, dan bukan pembunuh pewaris.",arti:"Tidak seorang pun yang disebut namanya dalam Al-Qur'an berhak waris kecuali: 1) Seagama dengan mayit, 2) Merdeka (bukan budak), 3) Bukan pembunuh pewaris.",sumber:"Kitab Al-Umm, Juz 4, Hal. 75"},
+kafir:{judul:"Dalil — Kafir / Murtad",arab:"لا يرث المسلم الكافر، ولا الكافر المسلم",dalil:"Muslim tidak mewarisi kafir, kafir tidak mewarisi Muslim. Termasuk murtad, karena murtad adalah kafir.",arti:"Muslim tidak mewarisi kafir, dan kafir tidak mewarisi Muslim.",sumber:"Kitab Al-Umm, Juz 4, Hal. 75, 87"},
+budak:{judul:"Dalil — Budak",arab:"من باع عبدا له مال فماله للبائع إلا أن يشترط المبتاع",dalil:"Budak tidak memiliki apa-apa. Hartanya milik tuannya.",arti:"Barangsiapa menjual budak yang punya harta, maka hartanya milik penjual. Dalil bahwa budak tidak memiliki sesuatu.",sumber:"Kitab Al-Umm, Juz 4, Hal. 75"},
+qatil:{judul:"Dalil — Pembunuh",arab:"لم أسمع اختلافا في أن قاتل الرجل عمدا لا يرث من قتل من دية، ولا مال شيئا",dalil:"Pembunuh 'amd sepakat tidak waris dari diyah dan harta.",arti:"Pembunuh sengaja tidak mewarisi dari diyah maupun harta.",sumber:"Kitab Al-Umm, Juz 4, Hal. 75"},
+qatilKhatha:{judul:"Dalil — Pembunuh Khatha'",arab:"ثم افترق الناس في القاتل خطأ، فقال بعض أصحابنا يرث من المال، ولا يرث من الدية وروي ذلك عن بعض أصحابنا عن النبي صلى الله عليه وسلم بحديث لا يثبته أهل العلم بالحديث، وقال غيرهم: لا يرث قاتل الخطأ من دية، ولا مال، وهو كقاتل العمد، وإذا لم يثبت الحديث فلا يرث قاتل عمد، ولا خطأ شيئا",dalil:"Pembunuh khatha' diperselisihkan. Satu pendapat: waris dari harta, tidak waris dari diyah, dengan hadis yang tidak ditetapkan ahli hadis. Pendapat lain: tidak waris dari diyah dan harta. Apabila hadisnya tidak tsabit, tidak waris sama sekali.",arti:"Apabila hadisnya tidak tsabit, pembunuh 'amd dan khatha' tidak waris sama sekali.",sumber:"Kitab Al-Umm, Juz 4, Hal. 75"},
+tidakMati:{judul:"Dalil — Tidak Diwarisi Sampai Mati",arab:"أن امرأ لا يكون موروثا أبدا حتى يموت، فإذا مات كان موروثا وأن الأحياء خلاف الموتى",dalil:"Seseorang tidak menjadi pewaris sampai dia mati.",arti:"Seseorang tidak menjadi pewaris selamanya sampai dia mati. Yang hidup berlawanan dengan yang mati.",sumber:"Kitab Al-Umm, Juz 4, Hal. 77–78"},
+mafqud:{judul:"Dalil — Mafqud",arab:"وقلنا به في المفقود وقلنا لا يقسم ماله حتى يعلم يقين وفاته. وقضى عمر وعثمان في امرأته بأن تتربص أربع سنين ثم تعتد أربعة أشهر وعشرا",dalil:"Harta Mafqud tidak dibagi sampai yakin wafatnya.",arti:"Tidak dibagi hartanya sampai diketahui secara yakin wafatnya. Qadha' 'Umar dan 'Utsman pada istrinya: menunggu empat tahun, kemudian ber'iddah empat bulan sepuluh hari.",sumber:"Kitab Al-Umm, Juz 4, Hal. 77–78"},
+suami:{judul:"Dalil — Suami",arab:"وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَاجُكُمْ إِنْ لَمْ يَكُنْ لَهُنَّ وَلَدٌ ۚ فَإِنْ كَانَ لَهُنَّ وَلَدٌ فَلَكُمُ الرُّبُعُ",dalil:"Suami 1/2 apabila istri tanpa walad, 1/4 apabila ada walad.",arti:"Bagi suami 1/2 = 50% apabila istri tidak punya walad. Apabila istri punya walad, suami 1/4 = 25%.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 12"},
+istri:{judul:"Dalil — Istri",arab:"وَلَهُنَّ الرُّبُعُ مِمَّا تَرَكْتُمْ إِنْ لَمْ يَكُنْ لَكُمْ وَلَدٌ ۖ فَإِنْ كَانَ لَكُمْ وَلَدٌ فَلَهُنَّ الثُّمُنُ",dalil:"Istri 1/4 apabila suami tanpa walad, 1/8 apabila ada walad.",arti:"Bagi istri 1/4 = 25% apabila suami tidak punya walad. Apabila suami punya walad, istri 1/8 = 12,5%.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 12"},
+ibu1:{judul:"Dalil — Ibu 1/3",arab:"فَإِنْ لَمْ يَكُنْ لَهُ وَلَدٌ وَوَرِثَهُ أَبَوَاهُ فَلِأُمِّهِ الثُّلُثُ",dalil:"Ibu 1/3 apabila mayit tanpa walad dan diwarisi kedua orang tuanya.",arti:"Apabila mayit tidak punya walad dan diwarisi kedua orang tuanya, ibu mendapat 1/3 = 33,33%.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 11"},
+ibu2:{judul:"Dalil — Ibu 1/6",arab:"فَإِنْ كَانَ لَهُ إِخْوَةٌ فَلِأُمِّهِ السُّدُسُ",dalil:"Ibu 1/6 apabila ada walad atau ada saudara banyak.",arti:"Ibu mendapat 1/6 = 16,67% apabila mayit punya walad atau punya saudara banyak (2 atau lebih).",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 11"},
+ibuUmari:{judul:"Dalil — Ibu pada 'Umariyatain",arab:"فَإِنْ لَمْ يَكُنْ لَهُ وَلَدٌ وَوَرِثَهُ أَبَوَاهُ فَلِأُمِّهِ الثُّلُثُ",dalil:"Pada 'Umariyatain, Ibu 1/3 sisa setelah Suami / Istri, bukan 1/3 seluruh harta.",arti:"Apabila Suami + Ayah + Ibu, atau Istri + Ayah + Ibu, tanpa walad dan tanpa saudara banyak, Ibu mendapat 1/3 sisa setelah bagian Suami / Istri.",sumber:"Madzhab Syafi'i — Qaul Zaid bin Tsabit, sebagaimana diamalkan dalam Bab Raddil Mawarits"},
+ayah1:{judul:"Dalil — Ayah 1/6",arab:"وَلِأَبَوَيْهِ لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ إِنْ كَانَ لَهُ وَلَدٌ",dalil:"Ayah 1/6 apabila ada walad.",arti:"Ayah mendapat 1/6 = 16,67% apabila mayit punya walad.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 11"},
+ayahAshabah:{judul:"Dalil — Ayah Sebagai 'Ashabah",arab:"وكان ما بقي للعصبة",dalil:"Apabila tidak ada walad, Ayah mengambil sisa sebagai 'ashabah. Apabila hanya ada anak perempuan, Ayah 1/6 + sisa.",arti:"Apabila mayit tidak punya walad, Ayah mengambil seluruh sisa harta. Apabila hanya ada anak perempuan, Ayah 1/6 + sisa.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79–80"},
+anakPr1:{judul:"Dalil — Anak Perempuan 1 Orang = 1/2",arab:"وَإِنْ كَانَتْ وَاحِدَةً فَلَهَا النِّصْفُ",dalil:"Anak perempuan 1 orang = 1/2.",arti:"Apabila anak perempuan hanya 1 orang dan tidak ada anak laki-laki, bagiannya 1/2 = 50%.",sumber:"An-Nisa 11 — Kitab Al-Umm, Juz 4, Hal. 79"},
+anakPr2:{judul:"Dalil — Anak Perempuan 2 Atau Lebih = 2/3",arab:"فَإِنْ كُنَّ نِسَاءً فَوْقَ اثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ",dalil:"Dua anak perempuan atau lebih = 2/3, dibagi bersama.",arti:"Apabila anak perempuan 2 atau lebih, tanpa anak laki-laki, mereka berbagi 2/3 = 66,67%.",sumber:"An-Nisa 11 — Kitab Al-Umm, Juz 4, Hal. 79"},
+anakLk:{judul:"Dalil — Anak Laki-laki + Perempuan",arab:"يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ",dalil:"Apabila ada anak laki-laki dan perempuan bersama, laki-laki 2 bagian, perempuan 1 bagian.",arti:"Apabila ada anak laki-laki dan perempuan bersama, harta dibagi 2 : 1.",sumber:"An-Nisa 11 — Kitab Al-Umm, Juz 4, Hal. 79"},
+anakLkSaja:{judul:"Dalil — Anak Laki-laki Sebagai 'Ashabah",arab:"وكان ما بقي للعصبة",dalil:"Anak laki-laki mengambil sisa harta sebagai 'ashabah.",arti:"Anak laki-laki mengambil sisa harta sebagai 'ashabah. Apabila bersama anak perempuan, laki-laki 2 bagian, perempuan 1 bagian.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79–80 — An-Nisa 11"},
+saudari:{judul:"Dalil — Saudari",arab:"إِنِ امْرُؤٌ هَلَكَ لَيْسَ لَهُ وَلَدٌ وَلَهُ أُخْتٌ فَلَهَا نِصْفُ مَا تَرَكَ",dalil:"Saudari sendiri = 1/2.",arti:"Apabila seseorang mati, tidak punya walad, dan punya saudari, saudarinya memperoleh 1/2 = 50%.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 176"},
+saudari2:{judul:"Dalil — Dua Saudari atau Lebih",arab:"فَإِنْ كَانَتَا اثْنَتَيْنِ فَلَهُمَا الثُّلُثَانِ مِمَّا تَرَكَ",dalil:"Dua saudari atau lebih = 2/3, dibagi bersama.",arti:"Apabila saudari 2 orang atau lebih, tanpa saudara laki-laki, tanpa walad, tanpa Ayah, mereka berbagi 2/3 = 66,67%.",sumber:"An-Nisa 176 — Kitab Al-Umm, Juz 4, Hal. 79"},
+ikhwah:{judul:"Dalil — Saudara Laki-laki dan Perempuan",arab:"وَإِنْ كَانُوا إِخْوَةً رِجَالًا وَنِسَاءً فَلِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ",dalil:"Apabila saudara laki-laki dan perempuan bersama, laki-laki 2 bagian, perempuan 1 bagian.",arti:"Apabila mereka saudara laki-laki dan perempuan, bagi laki-laki seperti bagian dua perempuan.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79 — An-Nisa 176"},
+saudariMaal:{judul:"Dalil — Saudari Sebagai 'Ashabah Ma'al Ghair",arab:"وكان ما بقي للعصبة",dalil:"Saudari kandung / seayah menjadi 'ashabah karena bersama anak perempuan.",arti:"Apabila ada anak perempuan dan tidak ada anak laki-laki, tidak ada Ayah, dan tidak ada saudara laki-laki, saudari kandung / seayah mengambil sisa sebagai 'ashabah ma'al ghair.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79–80 — Qaul Zaid bin Tsabit"},
+sSeibu1:{judul:"Dalil — Saudara Seibu 1 Orang",arab:"وَإِنْ كَانَ رَجُلٌ يُورَثُ كَلَالَةً أَوِ امْرَأَةٌ وَلَهُ أَخٌ أَوْ أُخْتٌ فَلِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ",dalil:"Saudara Seibu 1 orang = 1/6.",arti:"Apabila saudara seibu hanya 1 orang, bagiannya 1/6 = 16,67%.",sumber:"An-Nisa 12 — Kitab Al-Umm, Juz 4, Hal. 79"},
+sSeibu2:{judul:"Dalil — Saudara Seibu 2 Orang atau Lebih",arab:"فَإِنْ كَانُوا أَكْثَرَ مِنْ ذَلِكَ فَهُمْ شُرَكَاءُ فِي الثُّلُثِ",dalil:"Saudara Seibu 2 orang atau lebih = 1/3, dibagi rata.",arti:"Apabila saudara seibu 2 orang atau lebih, mereka berserikat dalam 1/3 = 33,33%, laki-laki dan perempuan sama rata.",sumber:"An-Nisa 12 — Kitab Al-Umm, Juz 4, Hal. 79"},
+radd:{judul:"Dalil — Bathilnya Radd",arab:"فهذه الآي في المواريث كلها تدل على أن الله عز وجل انتهى بمن سمى له فريضة إلى شيء، فلا ينبغي لأحد أن يزيد من انتهى الله به إلى شيء غير ما انتهى به، ولا ينقصه فبذلك قلنا: لا يجوز رد المواريث. وإذا ترك الرجل أخته أعطيتها نصف ما ترك وكان ما بقي للعصبة فإن لم تكن عصبة فلمواليه الذين أعتقوه، فإن لم يكن له موال أعتقوه كان النصف مردودا على جماعة المسلمين من أهل بلده، ولا تزاد أخته على النصف",dalil:"Allah telah berhenti pada furudh yang ditentukan. Tidak boleh menambah dan tidak boleh mengurangi. Maka Radd tidak berlaku. Sisa untuk 'ashabah, apabila tidak ada untuk mawali, apabila tidak ada untuk jama'ah Muslimin.",arti:"Ayat-ayat waris menunjukkan Allah sudah membatasi bagian tiap ahli waris. Tidak boleh Radd. Saudari diberi 1/2, sisanya untuk 'ashabah, apabila tidak ada untuk mawali yang memerdekakannya, apabila tidak ada untuk jama'ah Muslimin. Saudarinya tidak ditambah atas 1/2.",sumber:"Kitab Al-Umm, Juz 4, Hal. 79–80, 84"},
+aul:{judul:"Dalil — 'Aul",arab:"قول زيد بن ثابت وعمر وعثمان في العول",dalil:"Apabila total furudh melebihi 1, semua bagian dikurangi secara proporsional.",arti:"Apabila bagian-bagian yang Allah tetapkan jika dijumlah melebihi harta, setiap ahli waris dikurangi secara adil proporsional, tidak ada yang didahulukan.",sumber:"Kitab Al-Umm — Qaul Zaid bin Tsabit"},
+jadd:{judul:"Dalil — Jadd Bersama Saudara",arab:"وقلنا إذا ورث الجد مع الإخوة قاسمهم ما كانت المقاسمة خيرا له من الثلث، فإذا كان الثلث خيرا له منها أعطيه، وهذا قول زيد بن ثابت",dalil:"Jadd Muqasamah selama Muqasamah lebih baik baginya daripada Tsuluts 1/3. Apabila Tsuluts 1/3 lebih baik, diberi Tsuluts. Jadd tidak dikurangi dari Sudus 1/6. Jadd bukan Ayah.",arti:"Apabila Jadd mewarisi bersama saudara, dilakukan Muqasamah selama Muqasamah lebih baik baginya daripada Tsuluts 1/3 = 33,33%. Apabila Tsuluts lebih baik, diberi Tsuluts. Apabila bersama Furudh, Jadd memperoleh yang paling besar dari: Sudus 1/6 seluruh harta, Tsuluts 1/3 sisa, atau Muqasamah sisa.",sumber:"Kitab Al-Umm, Juz 4, Hal. 85–86"},
+mulaanah:{judul:"Dalil — Walad Mula'anah / Zina",arab:"إذا مات ولد الملاعنة وولد الزنا ورثت أمه حقها في كتاب الله وإخوته لأمه حقوقهم ونظرنا ما بقي فإن كانت أمه مولاة عتاقة كان ما بقي ميراثا لموالي أمه، وإن كانت عربية أو لا، ولاء لها كان ما بقي لجماعة المسلمين",dalil:"Ibunya memperoleh haknya, saudara seibunya memperoleh haknya. Sisanya untuk mawali ibunya apabila ibunya bekas budak, atau untuk jama'ah Muslimin apabila tidak ada wala'.",arti:"Ibunya memperoleh haknya. Apabila tanpa walad dan tanpa saudara, Ibu 1/3 = 33,33%. Apabila ada walad atau ada saudara, Ibu 1/6 = 16,67%. Saudara Seibu: satu orang 1/6 = 16,67%, dua orang atau lebih 1/3 = 33,33%.",sumber:"Kitab Al-Umm, Juz 4, Hal. 86"},
+majus:{judul:"Dalil — Majus — Dua Sebab",arab:"إذا أسلم المجوسي وابنة الرجل امرأته، أو أخته أمه نظرنا إلى أعظم السببين فورثناها به وألغينا الآخر وأعظمهما أثبتهما بكل حال، وإذا كانت أم أختا ورثناها بأنها أم وذلك أن الأم قد تثبت في كل حال والأخت قد تزول",dalil:"Apabila seseorang memiliki dua sebab waris, diambil sebab yang paling besar dan paling tetap, digugurkan sebab yang lain.",arti:"Apabila seseorang memiliki dua sebab waris, diperhatikan sebab yang paling besar dan paling tetap. Ibu yang juga saudari, diwariskan sebagai ibu, karena ibu tetap dalam segala keadaan, sedangkan saudari dapat gugur.",sumber:"Kitab Al-Umm, Juz 4, Hal. 86–87"},
+murtad:{judul:"Dalil — Murtad",arab:"لا يرث المسلم الكافر، ولا الكافر المسلم. وبهذا نقول فكل من خالف دين الإسلام من أهل الكتاب ومن أهل الأوثان فإن ارتد أحد من هؤلاء عن الإسلام لم يرثه المسلم لقول رسول الله صلى الله عليه وسلم، وقطع الله الولاية بين المسلمين والمشركين",dalil:"Murtad masuk dalam keumuman kafir. Murtad tidak mewarisi dan tidak diwarisi.",arti:"Muslim tidak mewarisi kafir, kafir tidak mewarisi Muslim. Setiap orang yang menyalahi Islam dari ahli kitab dan ahli berhala, apabila dia murtad dari Islam, tidak diwarisi oleh Muslim.",sumber:"Kitab Al-Umm, Juz 4, Hal. 87–91"},
+murtadHarta:{judul:"Dalil — Harta Murtad Ditahan",arab:"وقلنا لا يؤخذ مال المرتد عنه حتى يموت أو يقتل على ردته، وإن رجع إلى الإسلام كان أحق بماله. أقول إني أقف ماله حتى يموت فأجعله فيئا، أو يرجع إلى الإسلام فأرده إليه، ولا أحكم بالموت على حي",dalil:"Harta murtad tidak diambil sampai dia mati atau dibunuh dalam riddahnya.",arti:"Tidak diambil harta murtad darinya sampai dia mati atau dibunuh dalam riddahnya. Apabila dia kembali kepada Islam, dia lebih berhak atas hartanya.",sumber:"Kitab Al-Umm, Juz 4, Hal. 87–91"},
+musyrikah:{judul:"Dalil — Musyrikah",arab:"إن المشركة زوج وأم وأخوان لأب وأم وأخوان لأم فللزوج النصف وللأم السدس وللأخوين من الأم الثلث ويشركهم بنو الأب؛ لأن الأب لما سقط حكمه صاروا بني أم معا. فقلنا إنا إنما أشركناهم مع بني الأم؛ لأن الأم جمعتهم وسقط حكم الأب، فإذا سقط حكم الأب كان كأن لم يكن",dalil:"Suami 1/2, Ibu 1/6, Saudara Seibu 1/3, dan Saudara Seibu Sebapak turut berserikat ke dalam 1/3, karena hukum ayah telah gugur.",arti:"Musyrikah: Suami 1/2 = 50%, Ibu 1/6 = 16,67%, Saudara Seibu 1/3 = 33,33%, dan Saudara Seibu Sebapak turut berserikat ke dalam 1/3 = 33,33% tersebut. Pembagian sama rata.",sumber:"Kitab Al-Umm, Juz 4, Hal. 91–92"},
+wala:{judul:"Dalil — Wala'",arab:"وإنما الولاء لمن أعتقه — الولاء لحمة كلحمة النسب لا يباع ولا يوهب",dalil:"Wala' hanya untuk yang memerdekakan.",arti:"Wala' hanya untuk yang memerdekakan. Wala' seperti daging nasab, tidak dijual dan tidak dihibah. Sâibah tetap untuk yang memerdekakannya.",sumber:"Kitab Al-Umm, Juz 4, Hal. 81–84"}
+};
+function rp(x){return new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Math.round(x));}
+function pct(f){return (f*100).toFixed(2).replace('.00','').replace('.',',')+'%';}
+function fmtFrac(num,den){if(num===0) return '0'; if(num===den) return '1'; return num+'/'+den;}
+function dalilBox(d){return `<div class="dalil-box"><div class="dalil-arab">d.arab</div><divclass="dalil-title">{d.judul}</div><div class="dalil-text">${d.dalil}</div><div class="dalil-arti"><b>Artinya:</b> ${d.arti}</div><div class="dalil-sumber">Sumber: ${d.sumber}</div></div>`;}
 function hitung(){
-  let T=parseFloat(document.getElementById('harta').value);
-  if(!T||T<=0){alert('Masukkan total harta bersih yang valid');return;}
-  let suami=+document.getElementById('suami').value;
-  let istri=+document.getElementById('istri').value;
-  let ayah=+document.getElementById('ayah').value;
-  let ibu=+document.getElementById('ibu').value;
-  let aL=parseInt(document.getElementById('anakL').value)||0;
-  let aP=parseInt(document.getElementById('anakP').value)||0;
-  if(suami&&istri){alert('Tidak bisa ada suami dan istri sekaligus. Pewaris hanya satu jenis kelamin.');return;}
-  if(!suami&&!istri&&!ayah&&!ibu&&aL===0&&aP===0){alert('Pilih minimal 1 ahli waris');return;}
-  let adaAnak=(aL+aP)>0;
-  let hasil=[]; let sisa=T;
-  function ambil(nama,bagian,ket){
-    if(bagian>sisa) bagian=sisa;
-    sisa-=bagian;
-    if(bagian>0.5) hasil.push({nama,ket:ket||'',persen:bagian/T*100,jumlah:bagian});
-  }
-  if(suami) ambil('Suami', T*(adaAnak?1/4:1/2), adaAnak?'1/4 karena ada anak':'1/2 karena tanpa anak');
-  if(istri>0) ambil(istri+' orang Istri', T*(adaAnak?1/8:1/4), (adaAnak?'1/8':'1/4')+' dibagi rata '+istri+' orang');
-  if(ibu) ambil('Ibu', T*(adaAnak?1/6:1/3), adaAnak?'1/6 karena ada anak':'1/3 karena tanpa anak');
-  if(ayah&&adaAnak) ambil('Ayah', T*1/6, '1/6 karena ada anak');
-  if(adaAnak){
-    let totalBagian=aL*2+aP*1; let sisaAnak=sisa;
-    if(aL>0) ambil(`Anak Laki-laki (${aL} orang)`, sisaAnak*(aL*2/totalBagian), `Ashabah • @ ${formatRp(sisaAnak*2/totalBagian)} / orang • 2 bagian`);
-    if(aP>0) ambil(`Anak Perempuan (${aP} orang)`, sisaAnak*(aP*1/totalBagian), `Ashabah • @ ${formatRp(sisaAnak*1/totalBagian)} / orang • 1 bagian`);
-    sisa=0;
-  } else if(ayah){
-    ambil('Ayah (Ashabah)', sisa, 'Sisa harta');
-  }
-  let html=`<table><tr><th>Ahli Waris</th><th>Bagian</th><th>Jumlah</th></tr>`;
-  hasil.forEach(h=>{ html+=`<tr><td><b>${h.nama}</b><br><span style="color:#64748b;font-size:12px">${h.ket}</span></td><td>${h.persen.toFixed(2)}%</td><td><b style="color:#0f766e">${formatRp(h.jumlah)}</b></td></tr>`; });
-  html+=`</table><div class="total">Total Harta Bersih: <b>${formatRp(T)}</b></div>`;
-  if(sisa>1) html+=`<p style="color:#dc2626;font-size:13px">Sisa tidak terbagi (Radd): ${formatRp(sisa)} - butuh penetapan ulama.</p>`;
-  document.getElementById('tabel').innerHTML=html;
-  let txt=`KALKULATOR WARIS ISLAM\nTotal Harta Bersih: ${formatRp(T)}\n\n`;
-  hasil.forEach(h=>{ txt+=`${h.nama} (${h.persen.toFixed(2)}%): ${formatRp(h.jumlah)}\n`; });
-  txt+=`\nHitung di: ${window.location.href}`;
-  document.getElementById('ringkasan').dataset.teks=txt;
-  document.getElementById('output').style.display='block';
-  document.getElementById('output').scrollIntoView({behavior:'smooth'});
+let harta=parseFloat(document.getElementById('harta').value);
+if(!harta||harta<=0){alert('Masukkan harta bersih yang valid.');return;}
+let status=document.getElementById('statusPewaris').value, kasus=document.getElementById('kasus').value;
+let suami=+document.getElementById('suami').value, istri=+document.getElementById('istri').value, ayah=+document.getElementById('ayah').value, ibu=+document.getElementById('ibu').value, jaddIn=+document.getElementById('jadd').value;
+let saudaraL=parseInt(document.getElementById('saudaraL').value)||0;
+let saudaraP=parseInt(document.getElementById('saudaraP').value)||0;
+let saudariTambah=parseInt(document.getElementById('saudari').value)||0;
+let saudaraPtotal=saudaraP+saudariTambah;
+let sSeibu=parseInt(document.getElementById('sSeibu').value)||0, anakL=parseInt(document.getElementById('anakL').value)||0, anakP=parseInt(document.getElementById('anakP').value)||0, mutiq=+document.getElementById('mutiq').value, pencegah=document.getElementById('pencegah').value;
+let out='', hasil=[];
+let jadd = (ayah===1) ? 0 : jaddIn;
+let adaWalad=(anakL+anakP)>0, adaWaladLaki=anakL>0, adaAnakPr=anakP>0;
+let jmlSaudaraKandung=saudaraL+saudaraPtotal;
+let jmlSemuaSaudara=jmlSaudaraKandung+sSeibu;
+function push(nama,nilai,fracTxt,fracVal,badgeCls,badgeTxt,dalil,perOrang){hasil.push({nama,nilai,fracTxt,fracVal,badgeCls,badgeTxt,dalil,perOrang:perOrang||null});}
+function jawab(nama,nilai,fracTxt,fracVal,badgeCls,badgeTxt,dalil,perOrang){push(nama,nilai,fracTxt,fracVal,badgeCls,badgeTxt,dalil,perOrang);}
+function render(extraTop){
+  let total=hasil.reduce((a,b)=>a+b.nilai,0);
+  let rows=hasil.map(h=>`<tr><td><b>h.nama</b>{h.perOrang?`<br><span style="color:#A9B1D6">@ ${rp(h.perOrang)}/orang</span>`:''}<br><span style="color:#A9B1D6">${h.badgeTxt}</span></td><td class="frac">h.fracTxt</td><tdclass="pers">{pct(h.fracVal)}</td><td class="nom">${rp(h.nilai)}</td></tr>`).join('');
+  let tabel=`<table class="hasil-tabel"><tr><th>Ahli Waris</th><th>Pecahan</th><th>Persentase</th><th>Nominal</th></tr>rows<tr><td><b>TotalDibagikan</b></td><tdclass="frac">—</td><tdclass="pers">{pct(total/harta)}</td><td class="nom">rp(total)</td></tr><tr><td><b>TotalHarta</b></td><tdclass="frac">1</td><tdclass="pers">100%</td><tdclass="nom">{rp(harta)}</td></tr></table>`;
+  let detail=hasil.map(h=>`<div class="result-item"><div class="rp">${h.nama} memperoleh ${rp(h.nilai)} — ${h.fracTxt} = pct(h.fracVal){h.perOrang?` — @ ${rp(h.perOrang)}/orang`:''}</div><span class="badge h.badgeCls">{h.badgeTxt} — ${h.fracTxt} = pct(h.fracVal)</span>{dalilBox(h.dalil)}</div>`).join('');
+  document.getElementById('hasil').innerHTML=(extraTop||'')+`<div class="result-item ok"><div class="rp">Ringkasan Pembagian — Total ${rp(total)} dari rp(harta)</div>{tabel}</div>`+detail;
+  window.scrollTo({top:document.getElementById('hasil').offsetTop-80,behavior:'smooth'});
 }
-document.getElementById('btnHitung').addEventListener('click',hitung);
-document.getElementById('btnReset').addEventListener('click',()=>{location.reload()});
-document.getElementById('btnSalin').addEventListener('click',()=>{
-  let t=document.getElementById('ringkasan').dataset.teks||'Belum ada hasil';
-  navigator.clipboard.writeText(t).then(()=>alert('Hasil tersalin!'));
+if(suami===1&&istri>0){document.getElementById('hasil').innerHTML=`<div class="result-item danger"><div class="rp">Input Tidak Sah</div><div class="dalil-text">Suami dan Istri tidak dapat ada bersamaan untuk satu pewaris. Pewaris hanya satu: apabila pewaris perempuan, ahli warisnya Suami. Apabila pewaris laki-laki, ahli warisnya Istri.</div></div>`;return;}
+if(ayah===1&&jaddIn===1){out=`<div class="result-item warn"><div class="rp">Catatan: Jadd Mahjub oleh Ayah</div><div class="dalil-text">Jadd tidak dihitung karena Ayah masih ada. Ayah lebih dekat daripada Jadd.</div></div>`;}
+if(status==='hidup'){jawab('Pewaris (Masih Hidup)',0,'0',0,'mahjub','Tidak Ada Waris',DB.tidakMati);render(out);return;}
+if(status==='mafqud'){jawab('Mafqud',0,'0',0,'mahjub','Ditahan — Belum Yakin Wafat',DB.mafqud);render(out);return;}
+if(status==='murtad_hidup'){jawab('Murtad (Masih Hidup)',0,'0',0,'mahjub','Harta Ditahan',DB.murtadHarta);render(out);return;}
+let mawaniTop='';
+if(pencegah!=='0'){
+  let d = pencegah==='kafir'?DB.kafir : pencegah==='budak'?DB.budak : pencegah==='bunuh'?DB.qatil : DB.qatilKhatha;
+  let nm = pencegah==='kafir'?'Ahli Waris yang Kafir / Murtad':pencegah==='budak'?'Ahli Waris yang Budak':pencegah==='bunuh'?'Pembunuh Pewaris':'Pembunuh Khatha\'';
+  jawab(nm,0,'0',0,'mahjub','Gugur — 0 = 0%',d);
+  mawaniTop=`<div class="result-item danger"><div class="rp">Mawani' Al-Irts Terdeteksi</div><div class="dalil-text">Ahli waris yang terkena penghalang tersebut memperoleh 0 = 0%. Ahli waris yang lain tetap dihitung di bawah ini.</div>${dalilBox(DB.mawani)}</div>`;
+}
+if(kasus==='murtad'){jawab('Murtad / Beda Agama',0,'0',0,'mahjub','Tidak Mewarisi',DB.murtad);render(mawaniTop+out);return;}
+if(kasus==='wala'){
+  if(mutiq===1){jawab('Mu\'tiq — Sisa Sebagai Wala\'',harta,'Sisa',1,'ashabah','Wala\' — Sisa',DB.wala);}
+  else jawab('Wala\' — Tidak Ada Mu\'tiq',0,'0',0,'mahjub','Tidak Ada Mu\'tiq',DB.wala);
+  render(mawaniTop+out);return;
+}
+if(kasus==='majus'){
+  let fIbu = (adaWalad||jmlSemuaSaudara>=2)?1/6:1/3;
+  jawab('Ibu — Diwariskan Sebagai Ibu (Sebab Terbesar)',harta*fIbu,fIbu===1/6?'1/6':'1/3',fIbu,'furudh','Furudh — Sebab Ibu',DB.majus);
+  if(harta*(1-fIbu)>0) jawab('Sisa — Untuk Ahli Waris Lain / Jama\'ah Muslimin',harta*(1-fIbu),'Sisa',(1-fIbu),'baitul','Sisa',DB.majus);
+  render(mawaniTop+out);return;
+}
+if(kasus==='mulaanah'){
+  if(ibu===1){let f=(adaWalad||jmlSemuaSaudara>=2)?1/6:1/3; jawab('Ibu',harta*f,f===1/6?'1/6':'1/3',f,'furudh','Furudh',f===1/6?DB.ibu2:DB.ibu1);}
+  if(sSeibu===1){jawab('Saudara Seibu (1 Orang)',harta*1/6,'1/6',1/6,'furudh','Furudh',DB.sSeibu1);}
+  else if(sSeibu>=2){jawab(`Saudara Seibu (${sSeibu} Orang)`,harta*1/3,'1/3',1/3,'furudh','Furudh — Dibagi Rata',DB.sSeibu2,harta*(1/3)/sSeibu);}
+  let terpakai=hasil.reduce((a,b)=>a+b.nilai,0); let sisaM=harta-terpakai;
+  if(sisaM>1000){
+    if(mutiq===1) jawab('Sisa — Mawali Ibu',sisaM,'Sisa',sisaM/harta,'ashabah','Sisa untuk Mawali Ibu',DB.mulaanah);
+    else jawab('Sisa — Jama\'ah Muslimin',sisaM,'Sisa',sisaM/harta,'baitul','Sisa untuk Jama\'ah Muslimin',DB.mulaanah);
+  }
+  render(mawaniTop+out);return;
+}
+if(kasus==='musyrikah'){
+  if(!(suami===1&&ibu===1)){document.getElementById('hasil').innerHTML=`<div class="result-item"><div class="rp">Musyrikah — Bentuknya Belum Sesuai Kitab</div><div class="dalil-text">Musyrikah dalam naskah ini adalah suami, ibu, dua saudara seibu sebapak, dan dua saudara seibu.</div>${dalilBox(DB.musyrikah)}</div>`;return;}
+  let s=harta*1/2,i=harta*1/6,sis=harta-s-i;
+  jawab('Suami (Musyrikah)',s,'1/2',1/2,'furudh','Furudh',DB.musyrikah);
+  jawab('Ibu (Musyrikah)',i,'1/6',1/6,'furudh','Furudh',DB.musyrikah);
+  jawab('Saudara Seibu + Saudara Seibu Sebapak — Berserikat, Sama Rata',sis,'1/3',1/3,'furudh','Berserikat dalam 1/3',DB.musyrikah);
+  render(mawaniTop+out);return;
+}
+// ===== UMUM =====
+let isUmari = !adaWalad && jmlSemuaSaudara<2 && ayah===1 && ibu===1 && (suami===1||istri>0) && jadd===0;
+let furudhList=[];
+if(ibu===1){
+  if(isUmari){ /* dihitung setelah suami/istri */ }
+  else if(adaWalad||jmlSemuaSaudara>=2) furudhList.push({nama:'Ibu',frac:1/6,txt:'1/6',db:DB.ibu2});
+  else furudhList.push({nama:'Ibu',frac:1/3,txt:'1/3',db:DB.ibu1});
+}
+if(suami===1){let f=adaWalad?1/4:1/2; furudhList.push({nama:'Suami',frac:f,txt:f===1/2?'1/2':'1/4',db:DB.suami});}
+if(istri>0){let f=adaWalad?1/8:1/4; furudhList.push({nama:`Istri (${istri} Orang)`,frac:f,txt:f===1/4?'1/4':'1/8',db:DB.istri,perOrang:true});}
+if(ayah===1&&adaWalad){furudhList.push({nama:'Ayah',frac:1/6,txt:'1/6',db:DB.ayah1});}
+if(isUmari){
+  let pasangan = suami===1?1/2:1/4;
+  let ibuFrac = (1-pasangan)*(1/3);
+  furudhList.push({nama:'Ibu — 1/3 Sisa (Umariyatain)',frac:ibuFrac,txt:'1/3 Sisa',db:DB.ibuUmari});
+}
+let saudaraSeibuMahjub = adaWalad||ayah===1||jadd===1;
+if(!saudaraSeibuMahjub&&sSeibu>0){
+  if(sSeibu===1) furudhList.push({nama:'Saudara Seibu (1 Orang)',frac:1/6,txt:'1/6',db:DB.sSeibu1});
+  else furudhList.push({nama:`Saudara Seibu (${sSeibu} Orang)`,frac:1/3,txt:'1/3',db:DB.sSeibu2,perOrang:true});
+}
+let saudariMahjub = adaWalad||ayah===1||jadd===1;
+let saudariJadiAshabahMaal = !saudariMahjub && saudaraL===0 && adaAnakPr && !adaWaladLaki;
+if(!saudariMahjub&&!saudariJadiAshabahMaal&&jmlSaudaraKandung>0&&saudaraL===0){
+  if(saudaraPtotal===1) furudhList.push({nama:'Saudari Kandung / Seayah (1 Orang)',frac:1/2,txt:'1/2',db:DB.saudari});
+  else if(saudaraPtotal>=2) furudhList.push({nama:`Saudari Kandung / Seayah (${saudaraPtotal} Orang)`,frac:2/3,txt:'2/3',db:DB.saudari2,perOrang:true});
+}
+if(!adaWaladLaki&&adaAnakPr){
+  if(anakP===1) furudhList.push({nama:'Anak Perempuan (1 Orang)',frac:1/2,txt:'1/2',db:DB.anakPr1});
+  else furudhList.push({nama:`Anak Perempuan (${anakP} Orang)`,frac:2/3,txt:'2/3',db:DB.anakPr2,perOrang:true});
+}
+let totalFurudh = furudhList.reduce((a,b)=>a+b.frac,0);
+let isAul = totalFurudh>1.0001;
+let aulInfo='';
+if(isAul){aulInfo=`<div class="result-item warn"><div class="rp">Diterapkan 'Aul — Total Furudh totalFurudh.toFixed(4)&gt;1</div><divclass="dalil-text">Semuafurudhdikurangisecaraproporsional,sehinggatotalkembalimenjadi100%.</div>{dalilBox(DB.aul)}</div>`;}
+furudhList.forEach(f=>{
+  let fracEfektif = isAul ? f.frac/totalFurudh : f.frac;
+  let nilai = harta*fracEfektif;
+  let per = f.perOrang ? nilai/(f.nama.includes('Istri')?istri:(f.nama.includes('Saudara Seibu')?sSeibu:(f.nama.includes('Saudari')?saudaraPtotal:anakP))) : null;
+  jawab(f.nama,nilai,f.txt,fracEfektif,'furudh','Furudh',f.db,per);
 });
-document.getElementById('btnBagikan').addEventListener('click',()=>{
-  let url=window.location.href;
-  if(navigator.share){navigator.share({title:'Kalkulator Waris Islam',url}).catch(()=>{});} else {navigator.clipboard.writeText(url).then(()=>alert('Link tersalin: '+url));}
-});
+let terpakaiFurudh = hasil.reduce((a,b)=>a+b.nilai,0);
+let sisa = harta-terpakaiFurudh;
+if(jadd===1&&(saudaraL+saudaraPtotal)>0){
+  // Jadd: bandingkan Muqasamah, Tsuluts Sisa, Sudus seluruh harta — Muqasamah memakai sisa setelah Furudh di luar Jadd+Saudara
+  // Sisa untuk Jadd+Saudara = harta - furudh yang sudah dihitung (di luar saudara kandung yang sudah jadi furudh, dalam kasus ini saudara kandung tidak jadi furudh)
+  let sisaUntukJaddSaudara = harta - hasil.filter(h=>!h.nama.includes('Saudara')).reduce((a,b)=>a+b.nilai,0);
+  // Koreksi: bila saudara kandung sudah terhitung sebagai furudh (tidak terjadi di cabang Jadd), maka sisa dihitung ulang
+  if(hasil.some(h=>h.nama.includes('Saudari Kandung'))){sisaUntukJaddSaudara = sisa;}
+  let unitTotal = 1 + (saudaraL*2) + (saudaraPtotal*1);
+  let muq = sisaUntukJaddSaudara*(1/unitTotal);
+  let tsu = sisaUntukJaddSaudara*(1/3);
+  let sud = harta*(1/6);
+  let jn = Math.max(muq,tsu,sud);
+  let cara = jn===muq?'Muqasamah Sisa':(jn===tsu?'Tsuluts Sisa — 1/3 dari Sisa':'Sudus — 1/6 dari Seluruh Harta');
+  let txtJ = jn===sud?'1/6':(jn===tsu?'1/3 dari Sisa':'Muqasamah');
+  jawab('Jadd (Kakek)',jn,txtJ,jn/harta,'ashabah',cara,DB.jadd);
+  let sisaSaudara = sisaUntukJaddSaudara-jn;
+  if(sisaSaudara>1000){
+    if(saudaraL>0&&saudaraPtotal>0){let unit=(saudaraL*2)+saudaraPtotal, per=sisaSaudara/unit; jawab(`Saudara Laki-laki (saudaraLOrang)`,per*2*saudaraL,'2Bagian',(per*2*saudaraL)/harta,'ashabah','LilDzakarMitsluHazhzilUntsayain',DB.ikhwah,per*2);jawab(`Saudari({saudaraPtotal} Orang)`,per*saudaraPtotal,'1 Bagian',(per*saudaraPtotal)/harta,'ashabah','Lil Dzakar Mitslu Hazhzil Untsayain',DB.ikhwah,per);}
+    else if(saudaraL>0) jawab(`Saudara Laki-laki (${saudaraL} Orang)`,sisaSaudara,'Sisa',sisaSaudara/harta,'ashabah','Sisa untuk Ashabah',DB.radd,sisaSaudara/saudaraL);
+    else if(saudaraPtotal>0) jawab(`Saudari (${saudaraPtotal} Orang)`,sisaSaudara,'Sisa',sisaSaudara/harta,'ashabah','Sisa untuk Ashabah',DB.radd,sisaSaudara/saudaraPtotal);
+  }
+  render(mawaniTop+out+aulInfo);return;
+}
+if(jadd===1&& (saudaraL+saudaraPtotal)===0){
+  // Jadd tanpa saudara, tanpa Ayah, tanpa Walad: dalam naskah ini tidak ditetapkan furudh tersendiri untuk Jadd seorang diri.
+  // Agar tidak menambah hukum dari luar naskah, Jadd diperlakukan sebagai 'ashabah sisa setelah Furudh, sesuai “وكان ما بقي للعصبة”.
+  if(sisa>1000){jawab('Jadd — Sisa Sebagai Ashabah',sisa,'Sisa',sisa/harta,'ashabah','Sisa untuk Ashabah',DB.radd); sisa=0;}
+  render(mawaniTop+out+aulInfo);return;
+}
+// Ashabah: Anak Laki-laki
+if(adaWaladLaki){
+  let unit=(anakL*2)+anakP, per=sisa/unit;
+  jawab(`Anak Laki-laki (${anakL} Orang)`,per*2*anakL,'2 Bagian',(per*2*anakL)/harta,'ashabah','Ashabah Bil Ghair — 2 : 1',DB.anakLk,per*2);
+  if(anakP>0) jawab(`Anak Perempuan (${anakP} Orang)`,per*anakP,'1 Bagian',(per*anakP)/harta,'ashabah','Ashabah Bil Ghair — 2 : 1',DB.anakLk,per);
+  sisa=0;
+} else if(adaAnakPr){
+  // Ayah 1/6 + sisa, atau Saudari Ma'al Ghair
+  if(ayah===1&&sisa>1000){let v=sisa; jawab('Ayah — Sisa Sebagai Ashabah (Setelah 1/6 + Anak Perempuan)',v,'Sisa',v/harta,'ashabah','Ashabah — Sisa',DB.ayahAshabah); sisa=0;}
+  else if(saudariJadiAshabahMaal&&sisa>1000){let v=sisa; jawab(`Saudari Kandung / Seayah (${saudaraPtotal} Orang) — Ashabah Ma'al Ghair`,v,'Sisa',v/harta,'ashabah','Ashabah Ma\'al Ghair',DB.saudariMaal,v/saudaraPtotal); sisa=0;}
+} else {
+  // Tanpa walad
+  if(ayah===1&&sisa>1000){let v=sisa; jawab('Ayah — Sisa Sebagai Ashabah',v,'Sisa',v/harta,'ashabah','Ashabah Murni',DB.ayahAshabah); sisa=0;}
+  else if(jadd===0&&sisa>1000&&(saudaraL>0||saudaraPtotal>0)){
+    // Saudara kandung/seayah sebagai 'ashabah apabila belum menjadi furudh
+    let sudahFurudhSaudari = hasil.some(h=>h.nama.includes('Saudari Kandung'));
+    if(!sudahFurudhSaudari){
+      if(saudaraL>0&&saudaraPtotal>0){let unit=(saudaraL*2)+saudaraPtotal, per=sisa/unit; jawab(`Saudara Laki-laki (saudaraLOrang)`,per*2*saudaraL,'2Bagian',(per*2*saudaraL)/harta,'ashabah','LilDzakarMitsluHazhzilUntsayain',DB.ikhwah,per*2);jawab(`Saudari({saudaraPtotal} Orang)`,per*saudaraPtotal,'1 Bagian',(per*saudaraPtotal)/harta,'ashabah','Lil Dzakar Mitslu Hazhzil Untsayain',DB.ikhwah,per);}
+      else if(saudaraL>0){jawab(`Saudara Laki-laki (${saudaraL} Orang)`,sisa,'Sisa',sisa/harta,'ashabah','Sisa untuk Ashabah',DB.radd,sisa/saudaraL);}
+      sisa=0;
+    }
+  }
+}
+if(sisa>1000){
+  if(mutiq===1) jawab('Mu\'tiq — Sisa Sebagai Wala\'',sisa,'Sisa',sisa/harta,'ashabah','Wala\' — Sisa',DB.wala);
+  else jawab('Sisa Harta — Tidak Radd',sisa,'Sisa',sisa/harta,'baitul','Baitul Mal — Bukan Radd',DB.radd);
+}
+if(sisa>1000&&mutiq===1){
+  // Sudah ditangani di atas, tidak digandakan
+}
+render(mawaniTop+out+aulInfo);
+}
 </script>
 </body>
 </html>
+
+
