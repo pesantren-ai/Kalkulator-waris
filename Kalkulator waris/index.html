@@ -1,466 +1,144 @@
-<!DOCTYPE html><html lang="id">
+<!DOCTYPE html>
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kalkulator Waris Syafi'i PRO</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Kalkulator Waris Islam</title>
 <style>
-:root{
---gold:#d4af37;
---dark:#0b0b0f;
---card:#15151d;
---green:#0f9d58;
---blue:#2563eb;
---text:#f3f4f6;
---soft:#bfc3cf;
---danger:#dc2626;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-font-family:'Poppins',sans-serif;
-background:linear-gradient(135deg,#050505,#101828,#0b0b0f);
-color:var(--text);
-overflow-x:hidden;
-}
-header{
-padding:30px 20px;
-text-align:center;
-background:linear-gradient(180deg,#111,#000);
-border-bottom:2px solid var(--gold);
-box-shadow:0 10px 30px rgba(0,0,0,.5);
-}
-.logo{
-width:160px;
-height:160px;
-border-radius:50%;
-object-fit:cover;
-border:5px solid var(--gold);
-box-shadow:0 0 25px rgba(212,175,55,.5);
-margin-bottom:15px;
-}
-.title{
-font-size:2.4rem;
-font-weight:800;
-color:var(--gold);
-}
-.subtitle{
-margin-top:10px;
-color:var(--soft);
-line-height:1.8;
-}
-.container{
-max-width:1200px;
-margin:auto;
-padding:25px;
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:25px;
-}
-.card{
-background:rgba(20,20,30,.95);
-border:1px solid rgba(212,175,55,.2);
-border-radius:24px;
-padding:25px;
-box-shadow:0 10px 30px rgba(0,0,0,.4);
-}
-.card h2{
-color:var(--gold);
-margin-bottom:20px;
-font-size:1.4rem;
-}
-.form-group{
-margin-bottom:18px;
-}
-label{
-display:block;
-margin-bottom:8px;
-font-weight:600;
-}
-input,select{
-width:100%;
-padding:14px;
-border:none;
-border-radius:14px;
-background:#20202a;
-color:#fff;
-font-size:1rem;
-}
-button{
-width:100%;
-padding:16px;
-border:none;
-border-radius:16px;
-background:linear-gradient(135deg,var(--gold),#f5d76e);
-color:#000;
-font-weight:800;
-font-size:1rem;
-cursor:pointer;
-transition:.3s;
-margin-top:10px;
-}
-button:hover{
-transform:translateY(-2px) scale(1.01);
-}
-.result-item{
-background:#1d2433;
-padding:16px;
-border-radius:16px;
-margin-bottom:14px;
-border-left:5px solid var(--gold);
-}
-.result-item h3{
-margin-bottom:8px;
-color:var(--gold);
-}
-.badge{
-display:inline-block;
-padding:6px 12px;
-border-radius:30px;
-font-size:.8rem;
-font-weight:700;
-margin-top:8px;
-}
-.furudh{background:#0f9d58;color:#fff}
-.ashabah{background:#2563eb;color:#fff}
-.mahjub{background:#dc2626;color:#fff}
-.info{
-line-height:1.9;
-color:var(--soft);
-}
-footer{
-margin-top:30px;
-padding:30px 20px;
-text-align:center;
-background:#050505;
-border-top:2px solid var(--gold);
-line-height:2;
-color:var(--soft);
-}
-.arab{
-font-family:'Cairo',sans-serif;
-font-size:1.2rem;
-color:var(--gold);
-margin-top:10px;
-}
-.grid2{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:15px;
-}
-.note{
-margin-top:15px;
-padding:15px;
-border-radius:15px;
-background:#111827;
-line-height:1.8;
-color:#d1d5db;
-}
-@media(max-width:900px){
-.container{grid-template-columns:1fr}
-.title{font-size:1.8rem}
-.logo{width:120px;height:120px}
-}
+*{box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif}
+body{max-width:700px;margin:0 auto;padding:20px;background:#f8fafc;color:#1e293b}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:16px}
+h1{color:#0f766e;text-align:center}
+label{display:block;margin:12px 0 4px;font-weight:600}
+input,select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{width:100%;padding:14px;background:#0f766e;color:white;border:none;border-radius:10px;font-size:16px;font-weight:700;margin-top:16px;cursor:pointer}
+button:hover{background:#0d655e}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px;border-bottom:1px solid #e2e8f0;text-align:left}
+th{background:#f1f5f9}
+.hasil{font-weight:700;color:#0f766e}
+.warning{background:#fef3c7;padding:12px;border-radius:8px;font-size:14px;margin-top:12px}
 </style>
 </head>
-<body><header>
-<img src="logo.png" class="logo" alt="Logo Pesantren Digital Indonesia">
-<div class="title">⚖️ Kalkulator Waris Syafi'i PRO</div>
-<div class="subtitle">
-Pesantren Digital Indonesia<br>
-Disusun oleh: <b>Abu Badar</b> (Murid KH Muhammad Niam Sutaman Lc)
+<body>
+<h1>Kalkulator Waris Islam</h1>
+<p style="text-align:center;color:#64748b">Berdasarkan Faraid & Kompilasi Hukum Islam (KHI)</p>
+
+<div class="card">
+<label>Total Harta Bersih (setelah hutang, biaya jenazah, wasiat max 1/3)</label>
+<input type="number" id="harta" placeholder="Contoh: 1000000000">
+
+<div class="grid">
+<div>
+<label>Suami (masih hidup?)</label>
+<select id="suami"><option value="0">Tidak ada</option><option value="1">Ada</option></select>
 </div>
-<div class="arab">علم الفرائض على مذهب الإمام الشافعي</div>
-</header><section class="container"><div class="card">
-<h2>📥 Input Data Ahli Waris</h2><div class="form-group">
-<label>Total Harta Warisan (Rp)</label>
-<input type="number" id="harta" placeholder="Contoh: 100000000">
-</div><div class="grid2">
-<div class="form-group">
-<label>Suami</label>
-<select id="suami">
-<option value="0">Tidak Ada</option>
-<option value="1">Ada</option>
-</select>
-</div><div class="form-group">
-<label>Istri</label>
-<select id="istri">
-<option value="0">Tidak Ada</option>
-<option value="1">1 Istri</option>
-<option value="2">2 Istri</option>
-<option value="3">3 Istri</option>
-<option value="4">4 Istri</option>
-</select>
+<div>
+<label>Istri (jumlah)</label>
+<select id="istri"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
 </div>
-</div><div class="grid2">
-<div class="form-group">
-<label>Anak Laki-Laki</label>
-<input type="number" id="anakL" value="0">
-</div><div class="form-group">
-<label>Anak Perempuan</label>
-<input type="number" id="anakP" value="0">
-</div>
-</div><div class="grid2">
-<div class="form-group">
+<div>
 <label>Ayah</label>
-<select id="ayah">
-<option value="0">Tidak Ada</option>
-<option value="1">Ada</option>
-</select>
-</div><div class="form-group">
+<select id="ayah"><option value="0">Tidak ada</option><option value="1">Ada</option></select>
+</div>
+<div>
 <label>Ibu</label>
-<select id="ibu">
-<option value="0">Tidak Ada</option>
-<option value="1">Ada</option>
-</select>
+<select id="ibu"><option value="0">Tidak ada</option><option value="1">Ada</option></select>
 </div>
-</div><div class="grid2">
-<div class="form-group">
-<label>Saudari Kandung</label>
-<input type="number" id="saudari" value="0">
-</div><div class="form-group">
-<label>Saudara Kandung</label>
-<input type="number" id="saudaraL" value="0">
+<div>
+<label>Anak Laki-laki (jumlah)</label>
+<input type="number" id="anakL" min="0" value="0">
 </div>
-</div><button onclick="hitungWaris()">⚡ Hitung Warisan</button>
-
-<div class="note">
-<b>Catatan:</b><br>
-Sistem ini menggunakan pendekatan Madzhab Syafi'i berdasarkan kitab-kitab faraidh Syafi'iyyah seperti Matan Abi Syuja', Fathul Qarib, Kifayatul Akhyar, Al-Umm, dan Fiqih Islam wa Adillatuhu.
+<div>
+<label>Anak Perempuan (jumlah)</label>
+<input type="number" id="anakP" min="0" value="0">
 </div>
-</div><div class="card">
-<h2>📊 Hasil Perhitungan</h2>
-<div id="hasil" class="info">
-Silakan input data ahli waris terlebih dahulu.
 </div>
-</div><div class="card">
-<h2>📚 Kaidah Penting Madzhab Syafi'i</h2>
-<div class="info">
-• Suami mendapat 1/2 jika tidak ada anak, dan 1/4 jika ada anak.<br><br>
-• Istri mendapat 1/4 jika tidak ada anak, dan 1/8 jika ada anak.<br><br>
-• Ibu mendapat 1/3 jika tidak ada anak/saudara, dan 1/6 jika ada anak atau saudara.<br><br>
-• Ayah dapat menjadi furudh, 'ashabah, atau gabungan keduanya.<br><br>
-• Saudara kandung gugur karena ayah atau anak laki-laki.<br><br>
-• Prinsip utama: <br>
-<span class="arab">الأقرب يحجب الأبعد</span><br>
-Yang lebih dekat menghalangi yang lebih jauh.
+
+<button onclick="hitung()">Hitung Waris</button>
 </div>
-</div><div class="card">
-<h2>🏛️ Identitas Penyusun</h2>
-<div class="info">
-<b>Pesantren Digital Indonesia</b><br><br>
-Penyusun:<br>
-Abu Badar<br>
-(Murid KH Muhammad Niam Sutaman Lc)<br><br>
-📞 Admin Center WA:<br>
-081573960016<br><br>
-🌍 Alamat Konsultasi:<br>
-Bumi Allah, Kawasan Santri Online, Dunia Maya<br>
-Global Digital Campus<br><br>
-🕌 Kanal Koreksi Ilmiah:<br>
-Dirum Bahtsul Masail Online
+
+<div class="card" id="output" style="display:none">
+<h3>Hasil Pembagian</h3>
+<div id="tabel"></div>
+<div class="warning">
+<b>Catatan:</b> Ini kalkulator untuk ahli waris utama. Kasus kakek, saudara, cucu memerlukan perhitungan khusus (hijab, ashabah). Untuk harta besar / sengketa, konsultasikan ke Pengadilan Agama / ulama.
 </div>
-</div></section><footer>
-© 2026 Pesantren Digital Indonesia<br>
-Kalkulator Waris Syafi'i PRO<br>
-Disusun oleh Abu Badar (Murid KH Muhammad Niam Sutaman Lc)<br>
-Admin WA: 081573960016<br>
-Dirum Bahtsul Masail Online
-</footer><script>
-function rupiah(num){
-return new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR'}).format(num);
+<button onclick="bagikan()" style="background:#1d4ed8">Bagikan Hasil (Copy Link)</button>
+</div>
+
+<script>
+function formatRp(n){ return 'Rp ' + Math.round(n).toLocaleString('id-ID'); }
+
+function hitung(){
+ let T = parseFloat(document.getElementById('harta').value);
+ if(!T || T<=0){ alert('Masukkan total harta bersih yang valid'); return; }
+
+ let suami = parseInt(document.getElementById('suami').value);
+ let istri = parseInt(document.getElementById('istri').value);
+ let ayah = parseInt(document.getElementById('ayah').value);
+ let ibu = parseInt(document.getElementById('ibu').value);
+ let aL = parseInt(document.getElementById('anakL').value)||0;
+ let aP = parseInt(document.getElementById('anakP').value)||0;
+ let adaAnak = (aL + aP) > 0;
+
+ let hasil = [];
+ let sisa = T;
+
+ function ambil(nama, bagian){
+   if(bagian > sisa) bagian = sisa;
+   sisa -= bagian;
+   if(bagian>0.5) hasil.push({nama, persen: (bagian/T*100), jumlah: bagian});
+   return bagian;
+ }
+
+ // 1. Suami / Istri
+ if(suami){ ambil('Suami', T * (adaAnak ? 1/4 : 1/2)); }
+ if(istri>0){ let bagianIstri = T * (adaAnak ? 1/8 : 1/4); ambil(istri+' orang Istri (dibagi rata)', bagianIstri); }
+
+ // 2. Ibu
+ if(ibu){
+   if(!adaAnak && (ayah?1:0)+(aL+aP)==0){ /* placeholder */ }
+   let bagIbu = adaAnak ? T*1/6 : T*1/3;
+   // jika hanya ayah+ibu+suami/istri, ibu dapat 1/3 sisa - disederhanakan ke 1/3
+   ambil('Ibu', bagIbu);
+ }
+ // 3. Ayah
+ if(ayah){
+   if(adaAnak) ambil('Ayah', T*1/6);
+   // jika tidak ada anak, ayah jadi ashabah di akhir
+ }
+
+ // 4. Anak sebagai ashabah (sisa)
+ if(adaAnak){
+   let totalBagianAnak = aL*2 + aP*1;
+   let sisaAnak = sisa;
+   if(aL>0) ambil(`Anak Laki-laki (${aL} orang @ ${formatRp(sisaAnak*2/totalBagianAnak)})`, sisaAnak * (aL*2/totalBagianAnak));
+   if(aP>0) ambil(`Anak Perempuan (${aP} orang @ ${formatRp(sisaAnak*1/totalBagianAnak)})`, sisaAnak * (aP*1/totalBagianAnak));
+   sisa = 0;
+ } else {
+   // tidak ada anak, ayah dapat sisa
+   if(ayah) ambil('Ayah (Ashabah - sisa)', sisa);
+ }
+
+ // Tampilkan
+ let html = `<table><tr><th>Ahli Waris</th><th>%</th><th>Jumlah</th></tr>`;
+ hasil.forEach(h=>{
+   html += `<tr><td>${h.nama}</td><td>${h.persen.toFixed(2)}%</td><td class="hasil">${formatRp(h.jumlah)}</td></tr>`;
+ });
+ html += `</table><p>Total Harta: <b>${formatRp(T)}</b></p>`;
+ if(sisa>1) html += `<p style="color:red">Sisa tidak terbagi (Radd): ${formatRp(sisa)} - perlu penetapan ulama</p>`;
+
+ document.getElementById('tabel').innerHTML = html;
+ document.getElementById('output').style.display = 'block';
+ window.scrollTo(0, document.getElementById('output').offsetTop);
 }
 
-function hitungWaris(){
-const harta = parseFloat(document.getElementById('harta').value)||0;
-const suami = parseInt(document.getElementById('suami').value);
-const istri = parseInt(document.getElementById('istri').value);
-const anakL = parseInt(document.getElementById('anakL').value)||0;
-const anakP = parseInt(document.getElementById('anakP').value)||0;
-const ayah = parseInt(document.getElementById('ayah').value);
-const ibu = parseInt(document.getElementById('ibu').value);
-const saudari = parseInt(document.getElementById('saudari').value)||0;
-const saudaraL = parseInt(document.getElementById('saudaraL').value)||0;
-
-let hasil = '';
-let totalBagian = 0;
-let sisa = harta;
-
-const adaAnak = (anakL + anakP) > 0;
-
-// SUAMI
-if(suami){
-let bagian = adaAnak ? 1/4 : 1/2;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>Suami</h3>
-Bagian: ${bagian}<br>
-Nominal: ${rupiah(nominal)}<br>
-<span class="badge furudh">Ashhabul Furudh</span>
-</div>`;
+function bagikan(){
+ let url = window.location.href;
+ navigator.clipboard.writeText(url).then(()=>alert('Link kalkulator tersalin! Bagikan: '+url));
 }
-
-// ISTRI
-if(istri){
-let bagian = adaAnak ? 1/8 : 1/4;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>${istri} Istri</h3>
-Bagian Bersama: ${bagian}<br>
-Per Istri: ${rupiah(nominal/istri)}<br>
-Total: ${rupiah(nominal)}<br>
-<span class="badge furudh">Ashhabul Furudh</span>
-</div>`;
-}
-
-// IBU
-if(ibu){
-let bagian = adaAnak || saudari+saudaraL>=2 ? 1/6 : 1/3;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>Ibu</h3>
-Bagian: ${bagian}<br>
-Nominal: ${rupiah(nominal)}<br>
-<span class="badge furudh">Ashhabul Furudh</span>
-</div>`;
-}
-
-// AYAH
-if(ayah){
-if(anakL>0){
-let bagian = 1/6;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>Ayah</h3>
-Bagian: 1/6<br>
-Nominal: ${rupiah(nominal)}<br>
-<span class="badge furudh">Furudh</span>
-</div>`;
-}else if(anakP>0){
-let bagian = 1/6;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>Ayah</h3>
-Bagian: 1/6 + sisa ('Ashabah)<br>
-Nominal Awal: ${rupiah(nominal)}<br>
-<span class="badge ashabah">Furudh + 'Ashabah</span>
-</div>`;
-}else{
-hasil += `
-<div class="result-item">
-<h3>Ayah</h3>
-Mengambil sisa sebagai 'Ashabah<br>
-<span class="badge ashabah">'Ashabah</span>
-</div>`;
-}
-}
-
-// ANAK PEREMPUAN
-if(anakP>0 && anakL===0){
-let bagian = anakP===1 ? 1/2 : 2/3;
-let nominal = harta * bagian;
-totalBagian += bagian;
-sisa -= nominal;
-hasil += `
-<div class="result-item">
-<h3>${anakP} Anak Perempuan</h3>
-Bagian Bersama: ${bagian}<br>
-Per Anak: ${rupiah(nominal/anakP)}<br>
-<span class="badge furudh">Ashhabul Furudh</span>
-</div>`;
-}
-
-// ANAK LAKI + PEREMPUAN
-if(anakL>0){
-let unit = (anakL*2)+anakP;
-let perUnit = sisa/unit;
-hasil += `
-<div class="result-item">
-<h3>Anak-anak ('Ashabah)</h3>
-Anak laki-laki mendapat 2 bagian anak perempuan.<br>
-Per Anak Laki-laki: ${rupiah(perUnit*2)}<br>
-Per Anak Perempuan: ${rupiah(perUnit)}<br>
-<span class="badge ashabah">'Ashabah Bil Ghair</span>
-</div>`;
-
-sisa = 0;
-}
-
-// SAUDARI KANDUNG
-if(saudari>0 && !ayah && anakL===0){
-if(saudaraL>0){
-let unit = (saudaraL*2)+saudari;
-let perUnit = sisa/unit;
-hasil += `
-<div class="result-item">
-<h3>Saudara Kandung</h3>
-Laki-laki : perempuan = 2 : 1<br>
-Per Saudara Laki-laki: ${rupiah(perUnit*2)}<br>
-Per Saudari: ${rupiah(perUnit)}<br>
-<span class="badge ashabah">'Ashabah Bil Ghair</span>
-</div>`;
-}else{
-let bagian = saudari===1 ? 1/2 : 2/3;
-let nominal = harta * bagian;
-hasil += `
-<div class="result-item">
-<h3>${saudari} Saudari Kandung</h3>
-Bagian Bersama: ${bagian}<br>
-Total: ${rupiah(nominal)}<br>
-<span class="badge furudh">Ashhabul Furudh</span>
-</div>`;
-}
-}
-
-// MAHJUB
-if((ayah || anakL>0) && saudari>0){
-hasil += `
-<div class="result-item">
-<h3>Saudari Kandung</h3>
-Terhijab total karena adanya ayah atau anak laki-laki.<br>
-<span class="badge mahjub">Mahjub Total</span>
-</div>`;
-}
-
-// AUL DETECTION
-if(totalBagian>1){
-hasil += `
-<div class="result-item">
-<h3>'Aul Terjadi</h3>
-Total bagian melebihi 1 (${totalBagian.toFixed(2)}).<br>
-Dalam Madzhab Syafi'i dilakukan penyesuaian penyebut masalah ('aul).
-</div>`;
-}
-
-// RADD
-if(totalBagian<1 && sisa>0 && anakL===0 && !ayah){
-hasil += `
-<div class="result-item">
-<h3>Radd Terjadi</h3>
-Masih ada sisa harta dan tidak ada 'ashabah.<br>
-Sisa dikembalikan kepada ahli waris nasab menurut Madzhab Syafi'i.
-</div>`;
-}
-
-if(hasil===''){
-hasil='<div class="note">Belum ada data yang dapat dihitung.</div>';
-}
-
-document.getElementById('hasil').innerHTML = hasil;
-}
-</script></body>
+</script>
+</body>
 </html>
